@@ -1,0 +1,688 @@
+[
+  {
+    "id": "cat-home-loans",
+    "slug": "home-loans",
+    "path": "/home-loans",
+    "title": "Home loans",
+    "shortTitle": "Home loans",
+    "heroTitle": "Compare home loans with transparent rates, features, and refinancing insights",
+    "heroDescription": "Explore owner occupier, investor, fixed, variable, and split home loans using a comparison flow designed for confident shortlisting.",
+    "tagline": "Mortgages, refinance offers, offsets, and repayment tools in one comparison hub.",
+    "description": "Use rate, fee, and feature comparisons to build a sharper home-loan shortlist before you speak with a broker or lender.",
+    "icon": "Home",
+    "group": "Borrowing",
+    "highlights": [
+      "Variable, fixed, split, and refinance options",
+      "Feature-first comparisons across offset, redraw, and fee structures",
+      "Editorial guides for deposits, repayments, and refinancing timing"
+    ],
+    "stats": [
+      {
+        "label": "Featured lenders",
+        "value": "18"
+      },
+      {
+        "label": "Editorial guides",
+        "value": "6"
+      },
+      {
+        "label": "Popular tools",
+        "value": "2"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-home-loans-1",
+      "prod-home-loans-2",
+      "prod-home-loans-3"
+    ],
+    "guideIds": [
+      "guide-fixed-vs-variable-home-loans",
+      "guide-home-loan-refinancing-playbook"
+    ],
+    "toolIds": [
+      "tool-borrowing-power-estimator",
+      "tool-home-loan-repayment-calculator"
+    ],
+    "faqs": [
+      {
+        "question": "What matters beyond the advertised home loan rate?",
+        "answer": "Compare ongoing fees, comparison rates, repayment flexibility, and features such as offset accounts, redraw, and extra repayments."
+      },
+      {
+        "question": "When does refinancing become worth the effort?",
+        "answer": "Refinancing can be attractive when rate savings, cashback value, or better features outweigh switching costs and the paperwork involved."
+      }
+    ],
+    "seo": {
+      "title": "Home loans comparison hub",
+      "description": "Compare home loans, refinance options, and mortgage guides in a clean category-first experience.",
+      "keywords": [
+        "home loans",
+        "mortgage comparison",
+        "refinancing"
+      ]
+    }
+  },
+  {
+    "id": "cat-savings-accounts",
+    "slug": "savings-accounts",
+    "path": "/savings-accounts",
+    "title": "Savings accounts",
+    "shortTitle": "Savings",
+    "heroTitle": "Compare savings accounts built for bonus rates, everyday discipline, and emergency funds",
+    "heroDescription": "Review bonus-rate requirements, ongoing flexibility, and account conditions with a clean filterable savings comparison experience.",
+    "tagline": "Track bonus-rate hurdles, access conditions, and savings strategies.",
+    "description": "Use savings account comparisons and practical guides to find options that fit your cashflow habits, goals, and balance size.",
+    "icon": "PiggyBank",
+    "group": "Deposits",
+    "highlights": [
+      "Bonus and base rate comparisons",
+      "Savings goal planning and emergency-fund resources",
+      "Clear conditions for deposits, card usage, and withdrawals"
+    ],
+    "stats": [
+      {
+        "label": "Featured banks",
+        "value": "14"
+      },
+      {
+        "label": "Rate watch pieces",
+        "value": "4"
+      },
+      {
+        "label": "Tools",
+        "value": "1"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-savings-accounts-1",
+      "prod-savings-accounts-2",
+      "prod-savings-accounts-3"
+    ],
+    "guideIds": [
+      "guide-emergency-fund-blueprint"
+    ],
+    "toolIds": [
+      "tool-savings-goal-planner"
+    ],
+    "faqs": [
+      {
+        "question": "How often should I review my savings rate?",
+        "answer": "Quarterly reviews usually keep you close to the sharper offers while avoiding unnecessary account-hopping every few weeks."
+      },
+      {
+        "question": "Why do bonus-rate accounts advertise two rates?",
+        "answer": "Many savings accounts combine a base rate with an extra bonus rate that only applies when you meet monthly conditions."
+      }
+    ],
+    "seo": {
+      "title": "Savings accounts comparison hub",
+      "description": "Compare bonus-rate savings accounts and find savings guides, news, and tools.",
+      "keywords": [
+        "savings accounts",
+        "bonus rates",
+        "emergency fund"
+      ]
+    }
+  },
+  {
+    "id": "cat-term-deposits",
+    "slug": "term-deposits",
+    "path": "/term-deposits",
+    "title": "Term deposits",
+    "shortTitle": "Term deposits",
+    "heroTitle": "Compare term deposits by term length, maturity returns, and laddering strategy",
+    "heroDescription": "Shortlist term deposits by term, minimum balance, and payout structure with a layout designed for savers who want fixed returns.",
+    "tagline": "Fixed-return savings products with clear term-based comparisons and strategy guides.",
+    "description": "Review term deposit options by term length and flexibility, then use editorial content to structure a laddering approach if needed.",
+    "icon": "Landmark",
+    "group": "Deposits",
+    "highlights": [
+      "Short-, medium-, and long-term options",
+      "Laddering guidance and rate snapshots",
+      "Minimum deposit and interest payment comparisons"
+    ],
+    "stats": [
+      {
+        "label": "Products modelled",
+        "value": "12"
+      },
+      {
+        "label": "Featured terms",
+        "value": "3"
+      },
+      {
+        "label": "Guides",
+        "value": "2"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-term-deposits-1",
+      "prod-term-deposits-2",
+      "prod-term-deposits-3"
+    ],
+    "guideIds": [
+      "guide-term-deposit-laddering"
+    ],
+    "toolIds": [
+      "tool-term-deposit-interest-estimator"
+    ],
+    "faqs": [
+      {
+        "question": "When is laddering term deposits useful?",
+        "answer": "Laddering can help spread maturity dates, preserve some liquidity, and smooth reinvestment risk when rates change."
+      },
+      {
+        "question": "Can I withdraw from a term deposit early?",
+        "answer": "Early access is usually restricted and may reduce the interest paid, so liquidity needs should be considered before locking funds away."
+      }
+    ],
+    "seo": {
+      "title": "Term deposits comparison hub",
+      "description": "Compare term deposits by term length and maturity return with supporting guides and tools.",
+      "keywords": [
+        "term deposits",
+        "fixed savings",
+        "laddering"
+      ]
+    }
+  },
+  {
+    "id": "cat-personal-loans",
+    "slug": "personal-loans",
+    "path": "/personal-loans",
+    "title": "Personal loans",
+    "shortTitle": "Personal loans",
+    "heroTitle": "Compare personal loans by rate, fees, flexibility, and total borrowing cost",
+    "heroDescription": "Use a product-comparison interface focused on secured and unsecured personal loans, repayment predictability, and fee clarity.",
+    "tagline": "A clean place to compare loan pricing, fees, and payoff flexibility.",
+    "description": "Find personal loans for debt consolidation, renovations, or major purchases while keeping monthly repayment pressure in view.",
+    "icon": "Wallet",
+    "group": "Borrowing",
+    "highlights": [
+      "Secured and unsecured options",
+      "Rate, fee, and total-cost comparisons",
+      "Guides for repayment planning and red flags"
+    ],
+    "stats": [
+      {
+        "label": "Lenders featured",
+        "value": "11"
+      },
+      {
+        "label": "Average comparison view",
+        "value": "5 cards"
+      },
+      {
+        "label": "Guides",
+        "value": "2"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-personal-loans-1",
+      "prod-personal-loans-2",
+      "prod-personal-loans-3"
+    ],
+    "guideIds": [
+      "guide-personal-loan-fees-explained"
+    ],
+    "toolIds": [
+      "tool-personal-loan-true-cost-checklist"
+    ],
+    "faqs": [
+      {
+        "question": "Is the lowest personal-loan rate always the best option?",
+        "answer": "Not necessarily. Upfront fees, late fees, redraw flexibility, and the total amount repaid can matter just as much as the headline rate."
+      },
+      {
+        "question": "When does a secured personal loan make sense?",
+        "answer": "Secured loans can offer lower pricing but require an acceptable asset and may involve more risk if repayments become difficult."
+      }
+    ],
+    "seo": {
+      "title": "Personal loans comparison hub",
+      "description": "Compare personal loans by pricing, features, and total-cost considerations.",
+      "keywords": [
+        "personal loans",
+        "debt consolidation",
+        "loan comparison"
+      ]
+    }
+  },
+  {
+    "id": "cat-car-loans",
+    "slug": "car-loans",
+    "path": "/car-loans",
+    "title": "Car loans",
+    "shortTitle": "Car loans",
+    "heroTitle": "Compare car loans for new, used, EV, and dealer-finance alternatives",
+    "heroDescription": "Use category-led comparisons to review car-loan offers, rate structures, balloon repayments, and EV-friendly promotions.",
+    "tagline": "Shortlist finance options before you set foot in a dealership.",
+    "description": "Compare financing structures, repayment timing, and promotional offers so you can budget for the total cost of car ownership.",
+    "icon": "Car",
+    "group": "Borrowing",
+    "highlights": [
+      "New, used, and EV finance options",
+      "Balloon repayment and fee visibility",
+      "Purchase planning checklists and guides"
+    ],
+    "stats": [
+      {
+        "label": "Finance providers",
+        "value": "10"
+      },
+      {
+        "label": "Buying guides",
+        "value": "2"
+      },
+      {
+        "label": "Specialist products",
+        "value": "4"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-car-loans-1",
+      "prod-car-loans-2",
+      "prod-car-loans-3"
+    ],
+    "guideIds": [
+      "guide-first-car-finance-checklist"
+    ],
+    "toolIds": [
+      "tool-personal-loan-true-cost-checklist"
+    ],
+    "faqs": [
+      {
+        "question": "Should I compare dealer finance with bank car loans?",
+        "answer": "Yes. Dealer offers can be convenient, but rate discounts, balloon structures, and bundled extras should be compared against standalone lenders."
+      },
+      {
+        "question": "Do EV car loans work differently?",
+        "answer": "Some lenders now position EV-friendly loans with discounted pricing or sustainability branding, but the core comparison principles remain the same."
+      }
+    ],
+    "seo": {
+      "title": "Car loans comparison hub",
+      "description": "Compare new, used, and EV car-loan options with guides and planning tools.",
+      "keywords": [
+        "car loans",
+        "used car finance",
+        "EV finance"
+      ]
+    }
+  },
+  {
+    "id": "cat-credit-cards",
+    "slug": "credit-cards",
+    "path": "/credit-cards",
+    "title": "Credit cards",
+    "shortTitle": "Credit cards",
+    "heroTitle": "Compare credit cards by annual fee, rewards value, intro offers, and repayment fit",
+    "heroDescription": "Explore low-rate, balance-transfer, and rewards cards in a content-rich comparison hub designed to keep features and trade-offs obvious.",
+    "tagline": "Rewards, low-rate, and balance-transfer cards with clearer context.",
+    "description": "Review annual fees, intro offers, points value, and payoff strategy so your shortlist reflects how you actually use a card.",
+    "icon": "CreditCard",
+    "group": "Banking",
+    "highlights": [
+      "Low-rate, rewards, and balance-transfer cards",
+      "Annual fee and intro-offer comparisons",
+      "Payoff guides that keep total interest in focus"
+    ],
+    "stats": [
+      {
+        "label": "Cards highlighted",
+        "value": "15"
+      },
+      {
+        "label": "Guides",
+        "value": "4"
+      },
+      {
+        "label": "Featured offer types",
+        "value": "3"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-credit-cards-1",
+      "prod-credit-cards-2",
+      "prod-credit-cards-3"
+    ],
+    "guideIds": [
+      "guide-credit-card-rewards-without-overspending",
+      "guide-balance-transfer-timeline"
+    ],
+    "toolIds": [
+      "tool-balance-transfer-paydown-checker"
+    ],
+    "faqs": [
+      {
+        "question": "How should I compare rewards cards?",
+        "answer": "Look past the points headline and consider annual fee, earn caps, transfer partners, travel perks, and how much you realistically spend."
+      },
+      {
+        "question": "What makes a balance-transfer offer valuable?",
+        "answer": "A strong offer balances a long promotional window, manageable transfer fees, and a realistic repayment plan before the promo period ends."
+      }
+    ],
+    "seo": {
+      "title": "Credit cards comparison hub",
+      "description": "Compare credit cards, rewards offers, and balance-transfer options with practical payoff guidance.",
+      "keywords": [
+        "credit cards",
+        "rewards cards",
+        "balance transfer"
+      ]
+    }
+  },
+  {
+    "id": "cat-bank-accounts",
+    "slug": "bank-accounts",
+    "path": "/bank-accounts",
+    "title": "Bank accounts",
+    "shortTitle": "Bank accounts",
+    "heroTitle": "Compare transaction accounts, everyday banking features, and fee-free options",
+    "heroDescription": "Shortlist bank accounts by monthly fees, ATM access, digital features, and linked savings workflows in a clean comparison layout.",
+    "tagline": "Everyday accounts, spending tools, and digital banking features side by side.",
+    "description": "Find account options that suit salary deposits, spending controls, fee sensitivity, and app-first banking habits.",
+    "icon": "Building2",
+    "group": "Banking",
+    "highlights": [
+      "Fee-free and app-first account comparisons",
+      "Digital card controls and linked savings flows",
+      "Guides for everyday banking setup and cashflow hygiene"
+    ],
+    "stats": [
+      {
+        "label": "Account options",
+        "value": "13"
+      },
+      {
+        "label": "Guides",
+        "value": "2"
+      },
+      {
+        "label": "App-first picks",
+        "value": "5"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-bank-accounts-1",
+      "prod-bank-accounts-2",
+      "prod-bank-accounts-3"
+    ],
+    "guideIds": [
+      "guide-emergency-fund-blueprint",
+      "guide-business-cashflow-stack"
+    ],
+    "toolIds": [
+      "tool-business-cashflow-checkup"
+    ],
+    "faqs": [
+      {
+        "question": "What should I compare if I mostly bank from my phone?",
+        "answer": "App controls, instant notifications, card management, fee transparency, and linked savings features usually matter more than branch access."
+      },
+      {
+        "question": "Are fee-free accounts always the best choice?",
+        "answer": "Not always. Some accounts justify a fee with better features, bundled benefits, or higher value for the way you manage cashflow."
+      }
+    ],
+    "seo": {
+      "title": "Bank accounts comparison hub",
+      "description": "Compare everyday bank accounts, app-first features, and fee settings in one place.",
+      "keywords": [
+        "bank accounts",
+        "transaction accounts",
+        "digital banking"
+      ]
+    }
+  },
+  {
+    "id": "cat-insurance",
+    "slug": "insurance",
+    "path": "/insurance",
+    "title": "Insurance",
+    "shortTitle": "Insurance",
+    "heroTitle": "Compare insurance products by cover scope, excess settings, and policy fit",
+    "heroDescription": "Explore insurance options with a category page designed to balance premium visibility, excess choices, and practical policy guidance.",
+    "tagline": "Insurance comparison with a stronger focus on cover fit, not just the cheapest price.",
+    "description": "Use high-level insurance comparisons and guides to frame the right questions before requesting quotes from providers or brokers.",
+    "icon": "Shield",
+    "group": "Protection",
+    "highlights": [
+      "Home, car, travel, and landlord cover snapshots",
+      "Excess and inclusion trade-off guidance",
+      "Policy comparison content built for confident shortlisting"
+    ],
+    "stats": [
+      {
+        "label": "Insurance types",
+        "value": "4"
+      },
+      {
+        "label": "Guide bundles",
+        "value": "2"
+      },
+      {
+        "label": "Comparison scenarios",
+        "value": "8"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-insurance-1",
+      "prod-insurance-2",
+      "prod-insurance-3"
+    ],
+    "guideIds": [
+      "guide-insurance-excess-explained"
+    ],
+    "toolIds": [
+      "tool-energy-bill-compare-checklist"
+    ],
+    "faqs": [
+      {
+        "question": "Why compare excess and premium together?",
+        "answer": "Choosing a higher excess can reduce the premium, but it also changes what you would need to contribute when making a claim."
+      },
+      {
+        "question": "Can policy wording matter more than price?",
+        "answer": "Yes. Policy inclusions, exclusions, and claim handling rules can be more important than a small premium difference."
+      }
+    ],
+    "seo": {
+      "title": "Insurance comparison hub",
+      "description": "Compare insurance categories and policy-fit factors with practical cover guidance.",
+      "keywords": [
+        "insurance",
+        "policy comparison",
+        "excess"
+      ]
+    }
+  },
+  {
+    "id": "cat-energy",
+    "slug": "energy",
+    "path": "/energy",
+    "title": "Energy",
+    "shortTitle": "Energy",
+    "heroTitle": "Compare energy plans by estimated bill impact, green options, and switching clarity",
+    "heroDescription": "Review electricity and gas plan value with an information architecture built for bill visibility, switching prompts, and category-led guidance.",
+    "tagline": "Household energy comparison with greener-plan context and switching guidance.",
+    "description": "Use plan comparisons, switching checklists, and market commentary to shortlist energy plans with fewer surprises.",
+    "icon": "Zap",
+    "group": "Utilities",
+    "highlights": [
+      "Estimated bill comparisons and plan features",
+      "Green-energy and bundle visibility",
+      "Switching guidance for household cost reviews"
+    ],
+    "stats": [
+      {
+        "label": "Retailers represented",
+        "value": "9"
+      },
+      {
+        "label": "Household scenarios",
+        "value": "6"
+      },
+      {
+        "label": "Guides",
+        "value": "2"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-energy-1",
+      "prod-energy-2",
+      "prod-energy-3"
+    ],
+    "guideIds": [
+      "guide-energy-plan-switching"
+    ],
+    "toolIds": [
+      "tool-energy-bill-compare-checklist"
+    ],
+    "faqs": [
+      {
+        "question": "What should I compare beyond a headline discount?",
+        "answer": "Estimate annual bill impact, contract flexibility, solar feed-in settings, and whether the provider’s digital support fits your household."
+      },
+      {
+        "question": "When is it worth switching providers?",
+        "answer": "A review can be worthwhile when pricing drifts, discounts expire, or your usage profile changes enough to alter the best-value plan."
+      }
+    ],
+    "seo": {
+      "title": "Energy comparison hub",
+      "description": "Compare energy plans, switching guidance, and household cost signals in one place.",
+      "keywords": [
+        "energy plans",
+        "electricity comparison",
+        "gas plans"
+      ]
+    }
+  },
+  {
+    "id": "cat-broadband",
+    "slug": "broadband",
+    "path": "/broadband",
+    "title": "Broadband",
+    "shortTitle": "Broadband",
+    "heroTitle": "Compare broadband plans by speed tier, price, and household fit",
+    "heroDescription": "Find broadband options using a clean shortlist workflow for speed tiers, modem policies, and plan value across different home setups.",
+    "tagline": "Broadband comparison for streamers, families, and work-from-home households.",
+    "description": "Use plan cards and simple filters to compare price, speed, and setup suitability before switching or upgrading.",
+    "icon": "Wifi",
+    "group": "Utilities",
+    "highlights": [
+      "Speed-tier and price comparisons",
+      "Streaming, gaming, and WFH household angles",
+      "Guides for choosing realistic plan speeds"
+    ],
+    "stats": [
+      {
+        "label": "Speed tiers",
+        "value": "5"
+      },
+      {
+        "label": "Plan picks",
+        "value": "9"
+      },
+      {
+        "label": "Guides",
+        "value": "2"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-broadband-1",
+      "prod-broadband-2",
+      "prod-broadband-3"
+    ],
+    "guideIds": [
+      "guide-choose-broadband-speed"
+    ],
+    "toolIds": [
+      "tool-broadband-plan-shortlist"
+    ],
+    "faqs": [
+      {
+        "question": "Is the fastest plan always the best choice?",
+        "answer": "Not necessarily. A right-sized speed tier can deliver a better value outcome if your household does not need premium peak performance."
+      },
+      {
+        "question": "What else should I compare besides speed?",
+        "answer": "Look at setup fees, modem inclusions, customer support reputation, and whether the plan’s price stays reasonable after any promo window."
+      }
+    ],
+    "seo": {
+      "title": "Broadband comparison hub",
+      "description": "Compare broadband plans, speed tiers, and home-internet buying guides.",
+      "keywords": [
+        "broadband",
+        "internet plans",
+        "NBN comparison"
+      ]
+    }
+  },
+  {
+    "id": "cat-business",
+    "slug": "business",
+    "path": "/business",
+    "title": "Business",
+    "shortTitle": "Business",
+    "heroTitle": "Compare business banking, cards, and cashflow tools built for operators",
+    "heroDescription": "Explore business-focused products and guides with a category page designed for cashflow, working-capital, and fee-control priorities.",
+    "tagline": "Business banking, finance, and operations-focused comparison content.",
+    "description": "Use business-oriented product cards and operational guides to shortlist accounts, funding, and cashflow support options.",
+    "icon": "BriefcaseBusiness",
+    "group": "Business",
+    "highlights": [
+      "Business accounts, cards, and lending snapshots",
+      "Cashflow-focused editorial guidance",
+      "Simple admin views that can later connect to a backend CMS"
+    ],
+    "stats": [
+      {
+        "label": "Business product types",
+        "value": "5"
+      },
+      {
+        "label": "Guides",
+        "value": "2"
+      },
+      {
+        "label": "Cashflow tools",
+        "value": "1"
+      }
+    ],
+    "featuredProductIds": [
+      "prod-business-1",
+      "prod-business-2",
+      "prod-business-3"
+    ],
+    "guideIds": [
+      "guide-business-cashflow-stack"
+    ],
+    "toolIds": [
+      "tool-business-cashflow-checkup"
+    ],
+    "faqs": [
+      {
+        "question": "Which business banking feature matters most early on?",
+        "answer": "It depends on the business model, but fee predictability, integrations, multi-user access, and cashflow visibility are common priorities."
+      },
+      {
+        "question": "Should I separate business and personal banking immediately?",
+        "answer": "Keeping business finances separate usually improves clarity for budgeting, reconciliations, tax workflows, and general decision-making."
+      }
+    ],
+    "seo": {
+      "title": "Business finance comparison hub",
+      "description": "Compare business banking, cards, and cashflow support tools in one scalable hub.",
+      "keywords": [
+        "business banking",
+        "cashflow",
+        "business finance"
+      ]
+    }
+  }
+]

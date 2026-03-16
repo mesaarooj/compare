@@ -1,0 +1,16 @@
+[
+  {
+    "id": "user-admin",
+    "name": "Alex Morgan",
+    "email": "admin@fincompare.pro",
+    "passwordHash": "bf4e821236346ec1827d4501e8f3f16ac9d4d256b5dbb8aa636853935f5fc97f",
+    "role": "admin"
+  },
+  {
+    "id": "user-editor",
+    "name": "Priya Shah",
+    "email": "editor@fincompare.pro",
+    "passwordHash": "bf4e821236346ec1827d4501e8f3f16ac9d4d256b5dbb8aa636853935f5fc97f",
+    "role": "editor"
+  }
+]

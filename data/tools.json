@@ -1,0 +1,132 @@
+[
+  {
+    "id": "tool-borrowing-power-estimator",
+    "slug": "borrowing-power-estimator",
+    "title": "Borrowing power estimator",
+    "path": "/tools#borrowing-power-estimator",
+    "description": "A scaffolded tool card for estimating how borrowing capacity changes with income, expenses, and debt assumptions.",
+    "categorySlugs": [
+      "home-loans"
+    ],
+    "featured": true,
+    "icon": "Calculator",
+    "estimatedTime": "2 min",
+    "outcome": "Quick borrowing-capacity estimate"
+  },
+  {
+    "id": "tool-home-loan-repayment-calculator",
+    "slug": "home-loan-repayment-calculator",
+    "title": "Home loan repayment calculator",
+    "path": "/tools#home-loan-repayment-calculator",
+    "description": "A calculator-style listing card for testing mortgage repayments against loan size, term, and rate scenarios.",
+    "categorySlugs": [
+      "home-loans"
+    ],
+    "featured": true,
+    "icon": "Calculator",
+    "estimatedTime": "2 min",
+    "outcome": "Monthly repayment estimate"
+  },
+  {
+    "id": "tool-savings-goal-planner",
+    "slug": "savings-goal-planner",
+    "title": "Savings goal planner",
+    "path": "/tools#savings-goal-planner",
+    "description": "A simple planner card that helps users translate a savings target into a monthly contribution path.",
+    "categorySlugs": [
+      "savings-accounts",
+      "bank-accounts"
+    ],
+    "featured": true,
+    "icon": "PiggyBank",
+    "estimatedTime": "1 min",
+    "outcome": "Monthly savings target"
+  },
+  {
+    "id": "tool-term-deposit-interest-estimator",
+    "slug": "term-deposit-interest-estimator",
+    "title": "Term deposit interest estimator",
+    "path": "/tools#term-deposit-interest-estimator",
+    "description": "A term-based estimator card for comparing likely returns across deposit size and maturity options.",
+    "categorySlugs": [
+      "term-deposits"
+    ],
+    "featured": false,
+    "icon": "Landmark",
+    "estimatedTime": "1 min",
+    "outcome": "Estimated maturity return"
+  },
+  {
+    "id": "tool-balance-transfer-paydown-checker",
+    "slug": "balance-transfer-paydown-checker",
+    "title": "Balance transfer paydown checker",
+    "path": "/tools#balance-transfer-paydown-checker",
+    "description": "A checklist-style calculator card showing what monthly repayment pace is needed inside a promo window.",
+    "categorySlugs": [
+      "credit-cards"
+    ],
+    "featured": true,
+    "icon": "CreditCard",
+    "estimatedTime": "2 min",
+    "outcome": "Promo payoff pace"
+  },
+  {
+    "id": "tool-personal-loan-true-cost-checklist",
+    "slug": "personal-loan-true-cost-checklist",
+    "title": "Personal loan true-cost checklist",
+    "path": "/tools#personal-loan-true-cost-checklist",
+    "description": "A short comparison checklist card for judging rates, fees, and repayment flexibility before shortlisting a loan.",
+    "categorySlugs": [
+      "personal-loans",
+      "car-loans"
+    ],
+    "featured": false,
+    "icon": "ClipboardList",
+    "estimatedTime": "1 min",
+    "outcome": "True-cost review"
+  },
+  {
+    "id": "tool-business-cashflow-checkup",
+    "slug": "business-cashflow-checkup",
+    "title": "Business cashflow check-up",
+    "path": "/tools#business-cashflow-checkup",
+    "description": "A business tool card designed to highlight where account structure, approval flows, or finance settings may be creating friction.",
+    "categorySlugs": [
+      "business",
+      "bank-accounts"
+    ],
+    "featured": true,
+    "icon": "BriefcaseBusiness",
+    "estimatedTime": "3 min",
+    "outcome": "Cashflow friction snapshot"
+  },
+  {
+    "id": "tool-energy-bill-compare-checklist",
+    "slug": "energy-bill-compare-checklist",
+    "title": "Energy bill compare checklist",
+    "path": "/tools#energy-bill-compare-checklist",
+    "description": "A checklist card for comparing plan value, green settings, and likely switching friction on a household-bill review.",
+    "categorySlugs": [
+      "energy",
+      "insurance"
+    ],
+    "featured": false,
+    "icon": "Zap",
+    "estimatedTime": "1 min",
+    "outcome": "Switching shortlist"
+  },
+  {
+    "id": "tool-broadband-plan-shortlist",
+    "slug": "broadband-plan-shortlist",
+    "title": "Broadband plan shortlist helper",
+    "path": "/tools#broadband-plan-shortlist",
+    "description": "A speed-tier and household-fit helper card for narrowing a broadband shortlist before switching.",
+    "categorySlugs": [
+      "broadband"
+    ],
+    "featured": false,
+    "icon": "Wifi",
+    "estimatedTime": "1 min",
+    "outcome": "Right-sized speed tier"
+  }
+]

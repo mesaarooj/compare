@@ -1,0 +1,817 @@
+[
+  {
+    "id": "guide-fixed-vs-variable-home-loans",
+    "slug": "fixed-vs-variable-home-loans",
+    "type": "guide",
+    "title": "Fixed vs variable home loans: how to choose the right structure",
+    "excerpt": "A practical walkthrough of rate certainty, flexibility, and refinancing trade-offs when choosing between fixed and variable mortgages.",
+    "categorySlugs": [
+      "home-loans"
+    ],
+    "tags": [
+      "home loans",
+      "fixed rate",
+      "variable rate"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-02-12",
+    "readTime": "8 min read",
+    "featured": true,
+    "coverLabel": "Mortgage structure",
+    "content": [
+      {
+        "heading": "Start with your repayment comfort zone",
+        "paragraphs": [
+          "The fixed-versus-variable decision usually starts with cashflow confidence. Borrowers who value certainty often lean fixed, while borrowers who want flexibility may prefer variable or a split loan.",
+          "The right answer depends on how much repayment volatility your budget can comfortably absorb and how much you value features such as redraw or offset accounts."
+        ],
+        "bullets": [
+          "Fixed rates help with short-term budgeting.",
+          "Variable rates often unlock more flexibility.",
+          "Split structures can balance certainty and optionality."
+        ],
+        "tip": "A split loan can be useful when you want part of the balance protected from rate movements while keeping some flexibility."
+      },
+      {
+        "heading": "Compare the feature trade-offs, not just the rate",
+        "paragraphs": [
+          "A slightly lower fixed rate may still be a poor fit if it restricts extra repayments, offset access, or refinancing options.",
+          "Variable loans can cost more in the short term, but they often offer features that improve long-run flexibility and cashflow management."
+        ],
+        "bullets": [
+          "Check offset availability.",
+          "Review extra repayment rules.",
+          "Look at revert-rate behaviour after a fixed term."
+        ]
+      },
+      {
+        "heading": "When a refinance option matters most",
+        "paragraphs": [
+          "Borrowers planning to refinance within one or two years should closely examine break-cost risk and the lender’s digital switching process.",
+          "If the product is marketed around cashback or refinancing, compare the headline value against the loan’s ongoing pricing and feature quality."
+        ],
+        "bullets": [
+          "Estimate switching friction.",
+          "Compare the post-promo value.",
+          "Think about your likely repayment behaviour."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Fixed vs variable home loans: how to choose the right structure",
+      "description": "A practical walkthrough of rate certainty, flexibility, and refinancing trade-offs when choosing between fixed and variable mortgages.",
+      "keywords": [
+        "home loans",
+        "fixed rate",
+        "variable rate"
+      ]
+    }
+  },
+  {
+    "id": "guide-home-loan-refinancing-playbook",
+    "slug": "home-loan-refinancing-playbook",
+    "type": "guide",
+    "title": "Home loan refinancing playbook: a cleaner process for your shortlist",
+    "excerpt": "Use this guide to pressure-test refinance offers, compare long-run value, and decide when switching lenders may be worth it.",
+    "categorySlugs": [
+      "home-loans"
+    ],
+    "tags": [
+      "refinancing",
+      "home loans",
+      "cashback"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-01-28",
+    "readTime": "7 min read",
+    "featured": true,
+    "coverLabel": "Refinancing",
+    "content": [
+      {
+        "heading": "Why homeowners refinance",
+        "paragraphs": [
+          "The most common drivers are lower rates, better features, or the need to simplify debt and improve ongoing cashflow.",
+          "A refinance can also be strategic when a lender’s digital process, support model, or product flexibility better suits your next phase."
+        ],
+        "bullets": [
+          "Rate reduction",
+          "Feature upgrade",
+          "Debt simplification"
+        ]
+      },
+      {
+        "heading": "Build a simple refinance scorecard",
+        "paragraphs": [
+          "Compare the rate, comparison rate, fees, switching incentives, feature set, and process friction on one page.",
+          "That makes it easier to ignore flashy promotions that do not improve the overall deal."
+        ],
+        "bullets": [
+          "Rate and comparison rate",
+          "Offset, redraw, and repayments",
+          "Incentives vs switching costs"
+        ],
+        "tip": "A strong scorecard keeps you focused on what changes the total value of the loan, not just the marketing headline."
+      },
+      {
+        "heading": "Know when to pause",
+        "paragraphs": [
+          "If you are close to the end of a fixed period, planning to sell, or uncertain about your next move, it may be worth waiting until the timing is cleaner.",
+          "Refinancing is not only about a lower rate. It is about switching into a structure you will still like after the promo period fades."
+        ],
+        "bullets": [
+          "Review timing risk",
+          "Check property plans",
+          "Look at the post-promo rate"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Home loan refinancing playbook: a cleaner process for your shortlist",
+      "description": "Use this guide to pressure-test refinance offers, compare long-run value, and decide when switching lenders may be worth it.",
+      "keywords": [
+        "refinancing",
+        "home loans",
+        "cashback"
+      ]
+    }
+  },
+  {
+    "id": "guide-emergency-fund-blueprint",
+    "slug": "emergency-fund-blueprint",
+    "type": "guide",
+    "title": "Emergency fund blueprint: how to choose the right savings setup",
+    "excerpt": "A practical guide to selecting a savings structure for short-term resilience without overcomplicating your banking setup.",
+    "categorySlugs": [
+      "savings-accounts",
+      "bank-accounts"
+    ],
+    "tags": [
+      "savings",
+      "emergency fund",
+      "bank accounts"
+    ],
+    "author": "Sam Bennett",
+    "publishedAt": "2026-02-02",
+    "readTime": "6 min read",
+    "featured": true,
+    "coverLabel": "Savings strategy",
+    "content": [
+      {
+        "heading": "Choose an account you will actually use",
+        "paragraphs": [
+          "The best emergency-fund account is often the one that fits your monthly habits and keeps conditions manageable.",
+          "A top bonus rate can be attractive, but not if it requires a level of account discipline you will struggle to maintain."
+        ],
+        "bullets": [
+          "Low-friction setup",
+          "Clear access rules",
+          "Useful app visibility"
+        ]
+      },
+      {
+        "heading": "Separate access from temptation",
+        "paragraphs": [
+          "For many households, a linked but separate savings account offers a helpful balance between visibility and restraint.",
+          "If an account is too easy to dip into for discretionary spending, the emergency fund may never stabilise."
+        ],
+        "bullets": [
+          "Use named goals or savings buckets.",
+          "Turn on balance alerts.",
+          "Keep the account linked, but not front-and-centre in your daily spend view."
+        ],
+        "tip": "Good savings architecture often matters more than squeezing out the final few basis points of rate."
+      },
+      {
+        "heading": "Review your cash buffer in layers",
+        "paragraphs": [
+          "A blended setup can work well: some cash in an easy-access savings account and some in fixed-return products if the buffer is already established.",
+          "Your income stability, household obligations, and debt load should shape how large and how liquid the fund needs to be."
+        ],
+        "bullets": [
+          "Base layer for immediate access",
+          "Optional second layer for higher returns",
+          "Reassess as life changes"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Emergency fund blueprint: how to choose the right savings setup",
+      "description": "A practical guide to selecting a savings structure for short-term resilience without overcomplicating your banking setup.",
+      "keywords": [
+        "savings",
+        "emergency fund",
+        "bank accounts"
+      ]
+    }
+  },
+  {
+    "id": "guide-term-deposit-laddering",
+    "slug": "term-deposit-laddering",
+    "type": "guide",
+    "title": "Term deposit laddering explained without the jargon",
+    "excerpt": "Understand how laddering works, when it helps, and how to blend fixed returns with better liquidity.",
+    "categorySlugs": [
+      "term-deposits",
+      "savings-accounts"
+    ],
+    "tags": [
+      "term deposits",
+      "laddering",
+      "fixed returns"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-01-19",
+    "readTime": "5 min read",
+    "featured": true,
+    "coverLabel": "Fixed savings strategy",
+    "content": [
+      {
+        "heading": "What laddering actually does",
+        "paragraphs": [
+          "Laddering spreads your money across multiple term deposits with different maturity dates instead of locking everything away at once.",
+          "That structure can improve flexibility and reduce the pressure of reinvesting a large balance on a single date."
+        ],
+        "bullets": [
+          "Spread maturity dates",
+          "Reduce reinvestment timing risk",
+          "Preserve some liquidity"
+        ]
+      },
+      {
+        "heading": "When laddering helps most",
+        "paragraphs": [
+          "Laddering can be useful when rates are uncertain, you want staged access to funds, or you are building a savings strategy beyond everyday cash.",
+          "It is not always necessary, but it can create a calmer experience when compared with one all-in term deposit."
+        ],
+        "bullets": [
+          "Rate uncertainty",
+          "Large balances",
+          "Liquidity needs"
+        ]
+      },
+      {
+        "heading": "Keep the admin simple",
+        "paragraphs": [
+          "A ladder only works if you can track maturity dates and understand what happens at rollover.",
+          "Use a simple tracking sheet, calendar reminders, or a banking app that makes maturity handling obvious."
+        ],
+        "bullets": [
+          "Document maturity dates",
+          "Note rollover settings",
+          "Review your cash needs before each renewal"
+        ],
+        "tip": "Do not let a good structure become confusing admin. Simplicity is part of the value."
+      }
+    ],
+    "seo": {
+      "title": "Term deposit laddering explained without the jargon",
+      "description": "Understand how laddering works, when it helps, and how to blend fixed returns with better liquidity.",
+      "keywords": [
+        "term deposits",
+        "laddering",
+        "fixed returns"
+      ]
+    }
+  },
+  {
+    "id": "guide-credit-card-rewards-without-overspending",
+    "slug": "credit-card-rewards-without-overspending",
+    "type": "guide",
+    "title": "How to use a rewards credit card without overspending for points",
+    "excerpt": "A practical guide to judging rewards value, annual fees, and spending behaviour before you choose a card.",
+    "categorySlugs": [
+      "credit-cards"
+    ],
+    "tags": [
+      "credit cards",
+      "rewards",
+      "annual fee"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-02-22",
+    "readTime": "7 min read",
+    "featured": true,
+    "coverLabel": "Rewards strategy",
+    "content": [
+      {
+        "heading": "Start with your spending behaviour",
+        "paragraphs": [
+          "Rewards cards suit organised users who pay the balance in full and can extract value from points or travel perks.",
+          "If that is not your normal pattern, a lower-fee or lower-rate card may create better real-world value."
+        ],
+        "bullets": [
+          "Pay in full",
+          "Track category bonuses",
+          "Ignore inflated points headlines"
+        ]
+      },
+      {
+        "heading": "Translate rewards into cash-like value",
+        "paragraphs": [
+          "Points can be seductive because the numbers look large. The better comparison is the practical value you will actually redeem.",
+          "Once you subtract the annual fee and any behaviour changes needed to earn more points, some rewards cards lose their shine."
+        ],
+        "bullets": [
+          "Estimate cents-per-point value",
+          "Subtract the annual fee",
+          "Be realistic about redemption goals"
+        ]
+      },
+      {
+        "heading": "Know the warning signs",
+        "paragraphs": [
+          "A rewards strategy breaks quickly if the card tempts you into overspending, carrying a balance, or chasing signup offers you cannot fully use.",
+          "The right rewards card feels valuable without changing your spending personality."
+        ],
+        "bullets": [
+          "Watch annual-fee creep",
+          "Avoid carrying debt",
+          "Choose perks you will use"
+        ],
+        "tip": "If you are unsure, compare a lower-fee rewards card against a simple low-rate card and see which one still wins after realistic assumptions."
+      }
+    ],
+    "seo": {
+      "title": "How to use a rewards credit card without overspending for points",
+      "description": "A practical guide to judging rewards value, annual fees, and spending behaviour before you choose a card.",
+      "keywords": [
+        "credit cards",
+        "rewards",
+        "annual fee"
+      ]
+    }
+  },
+  {
+    "id": "guide-balance-transfer-timeline",
+    "slug": "balance-transfer-timeline",
+    "type": "guide",
+    "title": "Balance transfer timeline: plan the payoff before the promo expires",
+    "excerpt": "Map a balance-transfer strategy from setup to final repayment so the promotional period works in your favour.",
+    "categorySlugs": [
+      "credit-cards"
+    ],
+    "tags": [
+      "balance transfer",
+      "credit cards",
+      "debt payoff"
+    ],
+    "author": "Sam Bennett",
+    "publishedAt": "2026-01-09",
+    "readTime": "6 min read",
+    "featured": false,
+    "coverLabel": "Debt payoff",
+    "content": [
+      {
+        "heading": "Treat the promo period like a deadline",
+        "paragraphs": [
+          "A balance-transfer offer only works if the remaining balance is manageable before the promotional rate ends.",
+          "Working backwards from the expiry date gives you a realistic repayment target before you apply."
+        ],
+        "bullets": [
+          "Count the promo months",
+          "Set a monthly repayment target",
+          "Leave buffer for life events"
+        ]
+      },
+      {
+        "heading": "Do not ignore the transfer fee",
+        "paragraphs": [
+          "A small transfer fee may still be worth paying if the promo period is long enough and your payoff plan is disciplined.",
+          "But if your repayment pace is weak, the fee can become another cost layered on top of unfinished debt."
+        ],
+        "bullets": [
+          "Include the fee in total-cost thinking",
+          "Avoid new spending on the card",
+          "Check the reversion rate"
+        ]
+      },
+      {
+        "heading": "Build a simple close-out plan",
+        "paragraphs": [
+          "Use reminders, scheduled repayments, and a hard calendar review halfway through the promo period.",
+          "That keeps the card from quietly drifting into a higher-rate outcome once the window closes."
+        ],
+        "bullets": [
+          "Midpoint review",
+          "Scheduled repayments",
+          "Exit before the revert rate bites"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Balance transfer timeline: plan the payoff before the promo expires",
+      "description": "Map a balance-transfer strategy from setup to final repayment so the promotional period works in your favour.",
+      "keywords": [
+        "balance transfer",
+        "credit cards",
+        "debt payoff"
+      ]
+    }
+  },
+  {
+    "id": "guide-first-car-finance-checklist",
+    "slug": "first-car-finance-checklist",
+    "type": "guide",
+    "title": "First car finance checklist: what to compare before you commit",
+    "excerpt": "A no-fluff checklist covering dealer finance, loan structure, insurance, and the full cost of getting on the road.",
+    "categorySlugs": [
+      "car-loans",
+      "insurance"
+    ],
+    "tags": [
+      "car loans",
+      "dealer finance",
+      "budgeting"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-02-18",
+    "readTime": "5 min read",
+    "featured": true,
+    "coverLabel": "Vehicle finance",
+    "content": [
+      {
+        "heading": "Budget for ownership, not just the loan",
+        "paragraphs": [
+          "The monthly repayment is only one part of the equation. Insurance, registration, fuel, servicing, and unexpected repairs all matter.",
+          "That makes total cost of ownership a better decision lens than the repayment figure alone."
+        ],
+        "bullets": [
+          "Loan repayment",
+          "Insurance premium",
+          "Running costs"
+        ]
+      },
+      {
+        "heading": "Compare dealer finance with standalone lenders",
+        "paragraphs": [
+          "Dealer offers can save time, but convenience does not always equal value. Compare the rate, balloon structure, fees, and flexibility side by side.",
+          "A cleaner loan outside the dealership can still be worth the extra effort."
+        ],
+        "bullets": [
+          "Check balloon repayments",
+          "Look at monthly and total cost",
+          "Understand early-repayment rules"
+        ]
+      },
+      {
+        "heading": "Use pre-approval to reduce pressure",
+        "paragraphs": [
+          "Even a soft or conditional pre-approval can improve your negotiating position and reduce the chance of rushed product decisions.",
+          "Walking into a dealership with a shortlist is often better than building the finance plan on the spot."
+        ],
+        "bullets": [
+          "Know your budget ceiling",
+          "Compare before signing",
+          "Stay focused on total value"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "First car finance checklist: what to compare before you commit",
+      "description": "A no-fluff checklist covering dealer finance, loan structure, insurance, and the full cost of getting on the road.",
+      "keywords": [
+        "car loans",
+        "dealer finance",
+        "budgeting"
+      ]
+    }
+  },
+  {
+    "id": "guide-personal-loan-fees-explained",
+    "slug": "personal-loan-fees-explained",
+    "type": "guide",
+    "title": "Personal loan fees explained: the charges that change the real cost",
+    "excerpt": "A guide to setup fees, ongoing charges, and repayment flexibility so the total cost of a loan is easier to judge.",
+    "categorySlugs": [
+      "personal-loans"
+    ],
+    "tags": [
+      "personal loans",
+      "fees",
+      "comparison rate"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-01-25",
+    "readTime": "6 min read",
+    "featured": false,
+    "coverLabel": "Loan fees",
+    "content": [
+      {
+        "heading": "The headline rate is only the beginning",
+        "paragraphs": [
+          "Personal loans can look inexpensive at first glance, but setup fees, monthly charges, and penalty settings can shift the real cost.",
+          "That is why comparison rate thinking remains useful even if it is not the whole story."
+        ],
+        "bullets": [
+          "Setup fee",
+          "Monthly fee",
+          "Late or dishonour fees"
+        ]
+      },
+      {
+        "heading": "Flexibility can justify a slightly higher price",
+        "paragraphs": [
+          "Some borrowers benefit from extra repayments, payment-date choice, or simple redraw features. Those benefits can matter if the repayment plan changes over time.",
+          "A rigid loan with a lower rate is not always better if it creates friction later."
+        ],
+        "bullets": [
+          "Extra repayments",
+          "Repayment-date flexibility",
+          "Early exit terms"
+        ]
+      },
+      {
+        "heading": "Use a short total-cost checklist",
+        "paragraphs": [
+          "Before shortlisting, compare the total amount repaid, the timing of fees, and how forgiving the lender is if your plan needs to adjust.",
+          "That keeps the decision anchored to practical affordability."
+        ],
+        "bullets": [
+          "Total amount repaid",
+          "Fee timing",
+          "Repayment flexibility"
+        ],
+        "tip": "The best loan often feels predictable, not just cheap on a product card."
+      }
+    ],
+    "seo": {
+      "title": "Personal loan fees explained: the charges that change the real cost",
+      "description": "A guide to setup fees, ongoing charges, and repayment flexibility so the total cost of a loan is easier to judge.",
+      "keywords": [
+        "personal loans",
+        "fees",
+        "comparison rate"
+      ]
+    }
+  },
+  {
+    "id": "guide-energy-plan-switching",
+    "slug": "energy-plan-switching",
+    "type": "guide",
+    "title": "Energy plan switching guide: when a better household deal is worth the effort",
+    "excerpt": "A practical framework for reviewing an energy plan, estimating value, and deciding whether switching providers is worthwhile.",
+    "categorySlugs": [
+      "energy"
+    ],
+    "tags": [
+      "energy",
+      "switching",
+      "household bills"
+    ],
+    "author": "Sam Bennett",
+    "publishedAt": "2026-02-10",
+    "readTime": "5 min read",
+    "featured": true,
+    "coverLabel": "Utilities",
+    "content": [
+      {
+        "heading": "Start with your recent usage pattern",
+        "paragraphs": [
+          "Switching is easier to judge when you know whether your household usage is stable, seasonal, or already changing because of appliances or work habits.",
+          "A plan that looked fine last year may no longer suit the way you use power today."
+        ],
+        "bullets": [
+          "Check recent bills",
+          "Note peak usage periods",
+          "Look for changing household behaviour"
+        ]
+      },
+      {
+        "heading": "Estimate value, not just discount labels",
+        "paragraphs": [
+          "Discount language can be noisy. The more useful question is the expected bill impact once the tariff structure and any conditions are applied.",
+          "That means comparing realistic household outcomes, not just a promotional line."
+        ],
+        "bullets": [
+          "Estimated bill impact",
+          "Green-energy settings",
+          "Contract flexibility"
+        ]
+      },
+      {
+        "heading": "Know what will make switching annoying",
+        "paragraphs": [
+          "A provider switch should not create more admin than it solves. Billing support, online account management, and clear setup steps all matter.",
+          "A slightly sharper price may not be enough if the support experience is poor."
+        ],
+        "bullets": [
+          "Online support quality",
+          "Billing clarity",
+          "Ease of switching"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Energy plan switching guide: when a better household deal is worth the effort",
+      "description": "A practical framework for reviewing an energy plan, estimating value, and deciding whether switching providers is worthwhile.",
+      "keywords": [
+        "energy",
+        "switching",
+        "household bills"
+      ]
+    }
+  },
+  {
+    "id": "guide-choose-broadband-speed",
+    "slug": "choose-broadband-speed",
+    "type": "guide",
+    "title": "How to choose a broadband speed tier your household will actually use",
+    "excerpt": "A realistic framework for matching broadband speed to streaming, gaming, and work-from-home usage patterns.",
+    "categorySlugs": [
+      "broadband"
+    ],
+    "tags": [
+      "broadband",
+      "speed tiers",
+      "household internet"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-02-06",
+    "readTime": "5 min read",
+    "featured": true,
+    "coverLabel": "Connectivity",
+    "content": [
+      {
+        "heading": "Map your busiest household hour",
+        "paragraphs": [
+          "Broadband decisions make more sense when you focus on what happens at the busiest time of day, not an abstract ideal speed.",
+          "Streaming, gaming, video calls, and cloud backups can all compete for bandwidth in the same evening window."
+        ],
+        "bullets": [
+          "Peak-hour behaviour",
+          "Concurrent users",
+          "Upload as well as download needs"
+        ]
+      },
+      {
+        "heading": "Avoid paying for unused headroom",
+        "paragraphs": [
+          "The fastest plan is not automatically best. Many homes get better value from a mid-tier plan that already covers their realistic usage profile.",
+          "The goal is enough consistent performance, not maximum headline speed for its own sake."
+        ],
+        "bullets": [
+          "Enough speed",
+          "Stable performance",
+          "Sensible pricing"
+        ]
+      },
+      {
+        "heading": "Reassess when your setup changes",
+        "paragraphs": [
+          "A new work-from-home schedule, a larger household, or extra streaming devices can change the right answer quickly.",
+          "Plan switching is easiest when you already know your main pain points."
+        ],
+        "bullets": [
+          "More users",
+          "Higher-resolution streaming",
+          "Regular video calls"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "How to choose a broadband speed tier your household will actually use",
+      "description": "A realistic framework for matching broadband speed to streaming, gaming, and work-from-home usage patterns.",
+      "keywords": [
+        "broadband",
+        "speed tiers",
+        "household internet"
+      ]
+    }
+  },
+  {
+    "id": "guide-business-cashflow-stack",
+    "slug": "business-cashflow-stack",
+    "type": "guide",
+    "title": "Business cashflow stack: accounts, cards, and workflows that reduce money friction",
+    "excerpt": "An operator-focused guide to setting up business banking and finance tools that support better visibility and smoother decisions.",
+    "categorySlugs": [
+      "business",
+      "bank-accounts"
+    ],
+    "tags": [
+      "business banking",
+      "cashflow",
+      "accounts"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-01-15",
+    "readTime": "7 min read",
+    "featured": true,
+    "coverLabel": "Business operations",
+    "content": [
+      {
+        "heading": "Separate the operating layers",
+        "paragraphs": [
+          "Cashflow visibility improves when income, tax reserves, payroll, and discretionary spend are easy to distinguish.",
+          "That usually points to a cleaner account structure rather than trying to manage everything from one balance."
+        ],
+        "bullets": [
+          "Operating account",
+          "Tax reserve account",
+          "Spend-control layer"
+        ]
+      },
+      {
+        "heading": "Choose finance tools that fit the workflow",
+        "paragraphs": [
+          "A business card or overdraft can support cashflow, but only if the reporting, limits, and approval settings fit your team.",
+          "The best product is the one that reduces admin while preserving visibility."
+        ],
+        "bullets": [
+          "Integrations",
+          "Multi-user controls",
+          "Fee predictability"
+        ]
+      },
+      {
+        "heading": "Build for the next stage, not just today",
+        "paragraphs": [
+          "It is worth choosing tools that still make sense after a headcount increase or new revenue stream, even if they are slightly more sophisticated now.",
+          "Scalable banking architecture pays off when growth adds complexity."
+        ],
+        "bullets": [
+          "Scalable permissions",
+          "Export and reconciliation quality",
+          "Simple approval rules"
+        ],
+        "tip": "Think of business banking as part of your operating system, not just a place to park money."
+      }
+    ],
+    "seo": {
+      "title": "Business cashflow stack: accounts, cards, and workflows that reduce money friction",
+      "description": "An operator-focused guide to setting up business banking and finance tools that support better visibility and smoother decisions.",
+      "keywords": [
+        "business banking",
+        "cashflow",
+        "accounts"
+      ]
+    }
+  },
+  {
+    "id": "guide-insurance-excess-explained",
+    "slug": "insurance-excess-explained",
+    "type": "guide",
+    "title": "Insurance excess explained: the trade-off most people overlook",
+    "excerpt": "A simple guide to understanding how excess choices affect premium pricing and claim comfort.",
+    "categorySlugs": [
+      "insurance"
+    ],
+    "tags": [
+      "insurance",
+      "excess",
+      "premiums"
+    ],
+    "author": "Sam Bennett",
+    "publishedAt": "2026-01-31",
+    "readTime": "4 min read",
+    "featured": false,
+    "coverLabel": "Insurance basics",
+    "content": [
+      {
+        "heading": "What an excess really changes",
+        "paragraphs": [
+          "An excess is the amount you contribute when a claim is approved. It often influences the premium, which makes it one of the most important trade-offs in a policy.",
+          "A high excess can look efficient until a claim actually happens."
+        ],
+        "bullets": [
+          "Lower premium potential",
+          "Higher claim-time outlay",
+          "Policy fit question"
+        ]
+      },
+      {
+        "heading": "Choose an amount your cashflow can absorb",
+        "paragraphs": [
+          "The right excess is not the lowest or highest number on the screen. It is the amount your household could comfortably manage if something went wrong.",
+          "That makes excess selection a budgeting decision as much as an insurance one."
+        ],
+        "bullets": [
+          "Emergency cash buffer",
+          "Likelihood of smaller claims",
+          "Comfort with risk"
+        ]
+      },
+      {
+        "heading": "Compare excess settings across shortlist options",
+        "paragraphs": [
+          "Premiums only make sense when the excess settings are similar. Otherwise you may be comparing very different levels of claim-time cost.",
+          "Shortlist apples-to-apples before deciding which policy feels best."
+        ],
+        "bullets": [
+          "Match excess settings",
+          "Review inclusions",
+          "Check exclusions"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Insurance excess explained: the trade-off most people overlook",
+      "description": "A simple guide to understanding how excess choices affect premium pricing and claim comfort.",
+      "keywords": [
+        "insurance",
+        "excess",
+        "premiums"
+      ]
+    }
+  }
+]

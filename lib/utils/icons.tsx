@@ -1,0 +1,56 @@
+import type { LucideIcon } from 'lucide-react';
+import {
+  BadgeCheck,
+  BookOpen,
+  BriefcaseBusiness,
+  Building2,
+  Calculator,
+  Car,
+  CircleDollarSign,
+  ClipboardList,
+  Clock3,
+  CreditCard,
+  Database,
+  FileText,
+  Home,
+  Landmark,
+  LayoutDashboard,
+  Mail,
+  Newspaper,
+  PiggyBank,
+  Shield,
+  ShieldCheck,
+  Trophy,
+  Wifi,
+  Zap,
+} from 'lucide-react';
+
+const iconMap: Record<string, LucideIcon> = {
+  BadgeCheck,
+  BookOpen,
+  BriefcaseBusiness,
+  Building2,
+  Calculator,
+  Car,
+  CircleDollarSign,
+  ClipboardList,
+  Clock3,
+  CreditCard,
+  Database,
+  FileText,
+  Home,
+  Landmark,
+  LayoutDashboard,
+  Mail,
+  Newspaper,
+  PiggyBank,
+  Shield,
+  ShieldCheck,
+  Trophy,
+  Wifi,
+  Zap,
+};
+
+export function getIcon(name: string): LucideIcon {
+  return iconMap[name] ?? CircleDollarSign;
+}

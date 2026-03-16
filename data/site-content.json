@@ -1,0 +1,244 @@
+{
+  "home": {
+    "hero": {
+      "label": "Finance comparison platform",
+      "title": "Compare smarter across loans, cards, savings, utilities, and business money tools",
+      "description": "FinCompare Pro is a production-style Next.js application that combines category-led discovery, editorial content, awards, and admin-ready data architecture.",
+      "searchPlaceholder": "Search guides, reports, or a comparison category",
+      "primaryAction": {
+        "label": "Explore comparison hubs",
+        "href": "/home-loans"
+      },
+      "secondaryAction": {
+        "label": "Open awards",
+        "href": "/awards"
+      }
+    },
+    "stats": [
+      {
+        "label": "Comparison hubs",
+        "value": "11"
+      },
+      {
+        "label": "Demo products",
+        "value": "33"
+      },
+      {
+        "label": "Guides, news & reports",
+        "value": "26"
+      }
+    ],
+    "trustPoints": [
+      {
+        "title": "Category-first discovery",
+        "description": "A homepage structure built around major comparison categories and deeper content pathways.",
+        "icon": "BadgeCheck"
+      },
+      {
+        "title": "Editorial + product UX",
+        "description": "Guides, news, reports, and comparison cards work together in a consistent design system.",
+        "icon": "BookOpen"
+      },
+      {
+        "title": "Future API ready",
+        "description": "All page content flows through a repository and service layer so local JSON can later become REST endpoints.",
+        "icon": "Database"
+      }
+    ],
+    "sections": {
+      "categoriesTitle": "Popular comparison hubs",
+      "categoriesDescription": "Browse the main finance and household-bill categories from the home page just like a modern comparison destination should.",
+      "featuredTitle": "Featured comparison picks",
+      "featuredDescription": "High-quality sample product cards designed to scale across categories without changing the UI architecture.",
+      "awardsTitle": "Awards and promotional highlights",
+      "awardsDescription": "A second merchandising layer that helps spotlight winners while keeping the overall experience trustworthy.",
+      "editorialTitle": "Guides, reports, and tools",
+      "editorialDescription": "An information-rich platform should combine product comparison with explainers, market updates, and practical calculators.",
+      "toolsTitle": "Planning tools and calculators",
+      "toolsDescription": "These tool cards are scaffold-ready and can later be extended into full interactive calculators or forms."
+    },
+    "cta": {
+      "title": "Need a cleaner shortlist in less time?",
+      "description": "Use the comparison hubs for product discovery, the guides for education, and the dashboard as a starting point for future CMS workflows.",
+      "primaryAction": {
+        "label": "Browse guides",
+        "href": "/guides"
+      },
+      "secondaryAction": {
+        "label": "Open dashboard demo",
+        "href": "/dashboard"
+      }
+    }
+  },
+  "listingPages": {
+    "guides": {
+      "label": "Guides",
+      "title": "Expert guides for more confident money decisions",
+      "description": "Long-form explainers that help users understand trade-offs before they compare products or switch providers.",
+      "emptyTitle": "No guides matched those filters.",
+      "emptyDescription": "Try a broader category or a different search term to see more editorial content."
+    },
+    "news": {
+      "label": "News",
+      "title": "Finance and household-bill updates in a cleaner newsroom format",
+      "description": "A sample news index showing how category-led updates can live alongside comparison pages and guides.",
+      "emptyTitle": "No news matched those filters.",
+      "emptyDescription": "Reset the filters to explore the latest demo category updates."
+    },
+    "reports": {
+      "label": "Reports",
+      "title": "Research-style reports and market insights",
+      "description": "A report library designed for analysts, editors, and category managers who need deeper content blocks in the platform.",
+      "emptyTitle": "No reports matched those filters.",
+      "emptyDescription": "Try browsing another category or removing the search term."
+    },
+    "tools": {
+      "label": "Tools",
+      "title": "Calculators, checklists, and planning tools",
+      "description": "A reusable tool directory that can later evolve into real calculators, forms, or data-driven widgets.",
+      "emptyTitle": "No tools matched those filters.",
+      "emptyDescription": "Try clearing the filters to see the full planning-tool directory."
+    },
+    "awards": {
+      "label": "Awards",
+      "title": "Awards and promotional showcases",
+      "description": "A polished awards section that mirrors the merchandising role awards play on mature finance-comparison platforms.",
+      "emptyTitle": "No awards available.",
+      "emptyDescription": "Add award campaigns later by updating the JSON layer or wiring in your future API."
+    }
+  },
+  "about": {
+    "label": "About",
+    "title": "Built like a real client project, but ready for the next scaling step",
+    "description": "This demo codebase is intentionally structured like a production project: clean route groups, typed repositories, reusable components, and a data layer that can move from JSON to REST with minimal refactoring.",
+    "stats": [
+      {
+        "label": "Route groups",
+        "value": "3"
+      },
+      {
+        "label": "Reusable UI components",
+        "value": "20+"
+      },
+      {
+        "label": "Mock admin workflows",
+        "value": "Ready"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Clarity first",
+        "description": "Information-rich UX only works when the structure is clean, consistent, and trustworthy.",
+        "icon": "BadgeCheck"
+      },
+      {
+        "title": "Data-layer separation",
+        "description": "Pages never pull JSON directly. Repositories and services own data access.",
+        "icon": "Database"
+      },
+      {
+        "title": "Reusable sections",
+        "description": "Cards, heroes, breadcrumbs, filters, and CTAs are designed to scale across many pages.",
+        "icon": "LayoutDashboard"
+      }
+    ],
+    "milestones": [
+      {
+        "year": "Phase 1",
+        "title": "Local JSON launch",
+        "description": "Initial release uses JSON files and a repository/service layer."
+      },
+      {
+        "year": "Phase 2",
+        "title": "REST API swap",
+        "description": "Swap the data source from JSON to external endpoints with minimal UI churn."
+      },
+      {
+        "year": "Phase 3",
+        "title": "Real CMS and auth",
+        "description": "Replace demo auth and scaffolded admin actions with a production backend."
+      }
+    ],
+    "cta": {
+      "title": "See how the data architecture works",
+      "description": "Open the dashboard and repository layer to see how content management can evolve from local files to API-backed workflows.",
+      "primaryAction": {
+        "label": "Open dashboard",
+        "href": "/dashboard"
+      },
+      "secondaryAction": {
+        "label": "Read reports",
+        "href": "/reports"
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Contact and support patterns for the platform",
+    "description": "This page demonstrates how an about/contact layer can fit into the wider design system while still pulling copy from local structured content.",
+    "methods": [
+      {
+        "title": "Product and editorial",
+        "detail": "editorial@fincompare.pro",
+        "description": "Questions about guides, news, reports, and comparison methodology.",
+        "icon": "Mail"
+      },
+      {
+        "title": "Demo admin support",
+        "detail": "admin@fincompare.pro",
+        "description": "Questions about the dashboard, mock auth, or content architecture.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Office hours",
+        "detail": "Mon-Fri, 9am-5pm",
+        "description": "Illustrative operating hours for a platform support team.",
+        "icon": "Clock3"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does this contact form submit anywhere?",
+        "answer": "Not yet. The UI is included as a scaffold and marked for backend/API integration later."
+      },
+      {
+        "question": "Can the dashboard write back to JSON?",
+        "answer": "The dashboard includes add/edit/delete scaffolding, but persistence is intentionally left as a future backend task."
+      }
+    ],
+    "cta": {
+      "title": "Want to keep the architecture scalable?",
+      "description": "Use the same repository/service separation for support workflows, lead forms, and CRM integration when you connect a backend.",
+      "primaryAction": {
+        "label": "Browse architecture docs",
+        "href": "/about"
+      },
+      "secondaryAction": {
+        "label": "Open login",
+        "href": "/auth/login"
+      }
+    }
+  },
+  "dashboard": {
+    "label": "Dashboard",
+    "title": "Protected admin workspace for local JSON content",
+    "description": "This protected area lists demo content collections and shows where add/edit/delete actions can be wired to a future API or database.",
+    "todo": [
+      "Replace mock session auth with real Auth.js or an API-backed auth service.",
+      "Wire add, edit, and delete actions to REST endpoints or a CMS backend.",
+      "Add audit logging, content previews, and role-based permissions."
+    ],
+    "cta": {
+      "title": "Ready to move beyond local JSON?",
+      "description": "The dashboard and repository layer are structured so persistence can be added without rebuilding the UI.",
+      "primaryAction": {
+        "label": "Read migration notes",
+        "href": "/about"
+      },
+      "secondaryAction": {
+        "label": "Browse categories",
+        "href": "/home-loans"
+      }
+    }
+  }
+}

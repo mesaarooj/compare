@@ -1,0 +1,438 @@
+[
+  {
+    "id": "report-quarterly-banking-sentiment",
+    "slug": "quarterly-banking-sentiment",
+    "type": "report",
+    "title": "Quarterly banking sentiment report",
+    "excerpt": "A demo long-form report examining how consumers frame value across everyday banking, savings, and borrowing products.",
+    "categorySlugs": [
+      "bank-accounts",
+      "savings-accounts",
+      "credit-cards"
+    ],
+    "tags": [
+      "report",
+      "banking",
+      "consumer research"
+    ],
+    "author": "Research Desk",
+    "publishedAt": "2026-02-14",
+    "readTime": "9 min read",
+    "featured": true,
+    "coverLabel": "Consumer research",
+    "reportType": "Research report",
+    "keyFindings": [
+      "Users favour clarity over sheer feature count.",
+      "Savings conditions are nearly as important as headline rates.",
+      "Comparison UX benefits from showing practical trade-offs."
+    ],
+    "content": [
+      {
+        "heading": "Headline findings",
+        "paragraphs": [
+          "Consumers in our demo research model prioritised clarity and fee predictability over long lists of features they rarely use.",
+          "Products that combine understandable pricing with good digital visibility tend to outperform more feature-heavy alternatives in perceived value."
+        ],
+        "bullets": [
+          "Clarity beats complexity.",
+          "Fee predictability drives confidence.",
+          "Digital visibility improves perceived control."
+        ]
+      },
+      {
+        "heading": "Savings and everyday banking",
+        "paragraphs": [
+          "For savings and bank accounts, conditions and daily usability matter almost as much as the rate or fee itself.",
+          "Consumers respond well to product experiences that reduce cognitive load and make money movement easy to understand."
+        ],
+        "bullets": [
+          "Savings conditions shape satisfaction.",
+          "Account setup simplicity matters.",
+          "App experience changes product perception."
+        ]
+      },
+      {
+        "heading": "What it means for comparisons",
+        "paragraphs": [
+          "Comparison platforms benefit from surfacing feature trade-offs cleanly instead of assuming the lowest price always wins.",
+          "This supports richer shortlists and more realistic user decision-making."
+        ],
+        "bullets": [
+          "Show trade-offs clearly",
+          "Keep shortlist workflows simple",
+          "Make content and comparison views feel connected"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Quarterly banking sentiment report",
+      "description": "A demo long-form report examining how consumers frame value across everyday banking, savings, and borrowing products.",
+      "keywords": [
+        "report",
+        "banking",
+        "consumer research"
+      ]
+    }
+  },
+  {
+    "id": "report-household-savings-benchmark",
+    "slug": "household-savings-benchmark",
+    "type": "report",
+    "title": "Household savings benchmark",
+    "excerpt": "A benchmark-style report looking at emergency-fund behaviour, bonus-rate friction, and product-fit themes in savings decisions.",
+    "categorySlugs": [
+      "savings-accounts",
+      "term-deposits"
+    ],
+    "tags": [
+      "report",
+      "savings",
+      "households"
+    ],
+    "author": "Research Desk",
+    "publishedAt": "2026-01-30",
+    "readTime": "8 min read",
+    "featured": true,
+    "coverLabel": "Savings benchmark",
+    "reportType": "Benchmark report",
+    "keyFindings": [
+      "Low-friction savings structures outperform harder-to-maintain setups.",
+      "Emergency funds last better when account architecture reduces temptation.",
+      "Rate comparisons need condition context."
+    ],
+    "content": [
+      {
+        "heading": "What households optimise for",
+        "paragraphs": [
+          "Many households say they want the best rate, but their actual product satisfaction depends just as much on whether conditions are manageable.",
+          "That gap between stated intent and real behaviour is central to savings product design."
+        ],
+        "bullets": [
+          "Best rate is not the whole story.",
+          "Condition friction changes outcomes.",
+          "Savers value low-hassle consistency."
+        ]
+      },
+      {
+        "heading": "Emergency-fund behaviour",
+        "paragraphs": [
+          "Users are more likely to maintain an emergency buffer when the money is visible, labelled, and not constantly competing with everyday spending.",
+          "Simple setup choices can materially improve savings behaviour."
+        ],
+        "bullets": [
+          "Named goals help.",
+          "Linked but separate accounts work well.",
+          "Automation supports consistency."
+        ]
+      },
+      {
+        "heading": "Practical implication",
+        "paragraphs": [
+          "Comparison interfaces should let savers quickly understand the effort required to earn a rate, not just the number itself."
+        ],
+        "bullets": [
+          "Show condition burden",
+          "Highlight account usability",
+          "Support strategy content"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Household savings benchmark",
+      "description": "A benchmark-style report looking at emergency-fund behaviour, bonus-rate friction, and product-fit themes in savings decisions.",
+      "keywords": [
+        "report",
+        "savings",
+        "households"
+      ]
+    }
+  },
+  {
+    "id": "report-home-loan-refinance-window",
+    "slug": "home-loan-refinance-window",
+    "type": "report",
+    "title": "Home loan refinance window report",
+    "excerpt": "A refinance-focused report on switching intent, feature demand, and the role of digital process quality in mortgage shortlists.",
+    "categorySlugs": [
+      "home-loans"
+    ],
+    "tags": [
+      "report",
+      "home loans",
+      "refinancing"
+    ],
+    "author": "Research Desk",
+    "publishedAt": "2026-03-04",
+    "readTime": "10 min read",
+    "featured": true,
+    "coverLabel": "Mortgage research",
+    "reportType": "Mortgage report",
+    "keyFindings": [
+      "Refinancers want simpler digital processes.",
+      "Feature quality remains a decisive factor.",
+      "Shortlists improve when incentives stay in context."
+    ],
+    "content": [
+      {
+        "heading": "Switching intent remains feature-led",
+        "paragraphs": [
+          "Rate reductions still matter, but borrowers increasingly expect the refinance process itself to be less painful than it once was.",
+          "Products with decent core pricing and a credible process story gain an advantage in shortlist consideration."
+        ],
+        "bullets": [
+          "Rate still matters.",
+          "Digital switching quality matters more.",
+          "Borrowers want fewer process surprises."
+        ]
+      },
+      {
+        "heading": "Why product structure still wins",
+        "paragraphs": [
+          "A strong refinance offer is not only about a lower headline rate. Borrowers also value offset access, repayment flexibility, and a product they can keep after the switching incentive ends."
+        ],
+        "bullets": [
+          "Offset access",
+          "Repayment flexibility",
+          "Value after incentives"
+        ]
+      },
+      {
+        "heading": "Platform implication",
+        "paragraphs": [
+          "Comparison experiences that combine product cards, editorial guides, and refinance workflow guidance can better support real decision-making."
+        ],
+        "bullets": [
+          "Blend content and comparison",
+          "Surface process quality",
+          "Keep incentives in context"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Home loan refinance window report",
+      "description": "A refinance-focused report on switching intent, feature demand, and the role of digital process quality in mortgage shortlists.",
+      "keywords": [
+        "report",
+        "home loans",
+        "refinancing"
+      ]
+    }
+  },
+  {
+    "id": "report-credit-card-value-index",
+    "slug": "credit-card-value-index",
+    "type": "report",
+    "title": "Credit card value index",
+    "excerpt": "A value-focused report on how fee waivers, rewards utility, and debt sensitivity influence card comparison outcomes.",
+    "categorySlugs": [
+      "credit-cards"
+    ],
+    "tags": [
+      "report",
+      "credit cards",
+      "value"
+    ],
+    "author": "Research Desk",
+    "publishedAt": "2026-02-25",
+    "readTime": "8 min read",
+    "featured": false,
+    "coverLabel": "Card value",
+    "reportType": "Index report",
+    "keyFindings": [
+      "Annual fee clarity is essential to card value.",
+      "Behaviour-fit is a stronger signal than promo size.",
+      "Shortlists improve when year-two value is highlighted."
+    ],
+    "content": [
+      {
+        "heading": "The value lens",
+        "paragraphs": [
+          "Card shoppers often overfocus on the loudest promotional hook, but long-run value is usually shaped by annual fees, repayment habits, and practical benefit use.",
+          "Our demo value index rewards simplicity where it improves real consumer outcomes."
+        ],
+        "bullets": [
+          "Annual fee matters.",
+          "Behaviour matters.",
+          "Simple benefits can beat flashy ones."
+        ]
+      },
+      {
+        "heading": "Rewards versus low-rate trade-off",
+        "paragraphs": [
+          "For disciplined users, rewards cards can still perform well. For anyone who may revolve a balance, the economics can shift dramatically toward low-rate products."
+        ],
+        "bullets": [
+          "Pay-in-full users differ from balance carriers.",
+          "Points value should be translated into real-world value."
+        ]
+      },
+      {
+        "heading": "Comparison UX implication",
+        "paragraphs": [
+          "Shortlist tools should help users align card type with behaviour, not just list the biggest signup hook."
+        ],
+        "bullets": [
+          "Match product type to behaviour",
+          "Make year-two value visible",
+          "Reduce promo bias"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Credit card value index",
+      "description": "A value-focused report on how fee waivers, rewards utility, and debt sensitivity influence card comparison outcomes.",
+      "keywords": [
+        "report",
+        "credit cards",
+        "value"
+      ]
+    }
+  },
+  {
+    "id": "report-small-business-cashflow-survey",
+    "slug": "small-business-cashflow-survey",
+    "type": "report",
+    "title": "Small business cashflow survey",
+    "excerpt": "A report exploring fee predictability, approval controls, and banking integrations that shape business finance product choice.",
+    "categorySlugs": [
+      "business",
+      "bank-accounts"
+    ],
+    "tags": [
+      "report",
+      "business",
+      "cashflow"
+    ],
+    "author": "Research Desk",
+    "publishedAt": "2026-01-22",
+    "readTime": "9 min read",
+    "featured": false,
+    "coverLabel": "Operator research",
+    "reportType": "Business report",
+    "keyFindings": [
+      "Predictable fees outperform complex pricing structures.",
+      "Approval controls and integrations materially shape fit.",
+      "Business comparisons should connect products to workflow reality."
+    ],
+    "content": [
+      {
+        "heading": "Operators want fewer surprises",
+        "paragraphs": [
+          "Smaller businesses consistently rank predictable fees and clean reporting above complex rewards or broad feature lists.",
+          "The more a finance product reduces admin, the more likely it is to feel like a genuine operations upgrade."
+        ],
+        "bullets": [
+          "Predictability matters.",
+          "Reporting quality matters.",
+          "Admin reduction creates value."
+        ]
+      },
+      {
+        "heading": "Control and access",
+        "paragraphs": [
+          "Approval workflows, multi-user permissions, and the ability to separate different money layers all contribute to stronger cashflow confidence."
+        ],
+        "bullets": [
+          "Multi-user permissions",
+          "Approval rules",
+          "Segregated money layers"
+        ]
+      },
+      {
+        "heading": "Why comparison depth matters",
+        "paragraphs": [
+          "Business users benefit from comparison experiences that connect product structure with operational workflow, not just price."
+        ],
+        "bullets": [
+          "Connect products to workflows",
+          "Expose fee structure cleanly",
+          "Support growth-stage decisions"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Small business cashflow survey",
+      "description": "A report exploring fee predictability, approval controls, and banking integrations that shape business finance product choice.",
+      "keywords": [
+        "report",
+        "business",
+        "cashflow"
+      ]
+    }
+  },
+  {
+    "id": "report-energy-and-connectivity-household-costs",
+    "slug": "energy-and-connectivity-household-costs",
+    "type": "report",
+    "title": "Energy and connectivity household costs report",
+    "excerpt": "A cross-category report looking at how households compare recurring bill categories such as energy and broadband.",
+    "categorySlugs": [
+      "energy",
+      "broadband"
+    ],
+    "tags": [
+      "report",
+      "energy",
+      "broadband",
+      "household bills"
+    ],
+    "author": "Research Desk",
+    "publishedAt": "2026-03-06",
+    "readTime": "8 min read",
+    "featured": true,
+    "coverLabel": "Household costs",
+    "reportType": "Cross-category report",
+    "keyFindings": [
+      "Switching friction shapes household bill decisions.",
+      "Different categories need different lead metrics.",
+      "Consistent comparison UX improves cross-category trust."
+    ],
+    "content": [
+      {
+        "heading": "Recurring bill behaviour",
+        "paragraphs": [
+          "Households often compare recurring services differently from finance products. The perceived hassle of switching has a larger influence on the final decision.",
+          "That means simplicity and support can materially affect whether savings are actually captured."
+        ],
+        "bullets": [
+          "Switching hassle affects outcomes.",
+          "Support experience matters.",
+          "Price is not the only driver."
+        ]
+      },
+      {
+        "heading": "Energy versus broadband",
+        "paragraphs": [
+          "Broadband shoppers often focus on speed confidence, while energy shoppers care more about expected bill impact and billing clarity.",
+          "Despite the category differences, both groups respond well to straightforward comparison journeys."
+        ],
+        "bullets": [
+          "Broadband = speed confidence",
+          "Energy = bill confidence",
+          "Both benefit from simple shortlists"
+        ]
+      },
+      {
+        "heading": "Design implication",
+        "paragraphs": [
+          "Cross-category comparison platforms should maintain a consistent interaction model while still surfacing the right metrics for each product type."
+        ],
+        "bullets": [
+          "Consistent UX",
+          "Category-specific metrics",
+          "Clear decision framing"
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Energy and connectivity household costs report",
+      "description": "A cross-category report looking at how households compare recurring bill categories such as energy and broadband.",
+      "keywords": [
+        "report",
+        "energy",
+        "broadband",
+        "household bills"
+      ]
+    }
+  }
+]

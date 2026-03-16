@@ -1,0 +1,1487 @@
+[
+  {
+    "id": "prod-home-loans-1",
+    "categorySlug": "home-loans",
+    "provider": "Summit Bank",
+    "slug": "summit-bank-variable-flex-home-loan",
+    "name": "Variable Flex Home Loan",
+    "type": "Variable",
+    "summary": "A flexible owner-occupier mortgage with offset and redraw access for borrowers who want repayment control.",
+    "heroMetric": {
+      "label": "Variable rate",
+      "value": "5.84% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "5.93% p.a."
+    },
+    "score": 4.8,
+    "featured": true,
+    "awardBadge": "Editor's pick",
+    "comparisonPoints": [
+      {
+        "label": "Loan size",
+        "value": "$250k - $2m"
+      },
+      {
+        "label": "Repayments",
+        "value": "Weekly or monthly"
+      },
+      {
+        "label": "Offset",
+        "value": "100% offset"
+      }
+    ],
+    "features": [
+      "Unlimited extra repayments",
+      "Redraw available",
+      "Digital refinance support"
+    ],
+    "tags": [
+      "Offset",
+      "Refinance"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-home-loans-2",
+    "categorySlug": "home-loans",
+    "provider": "Aurora Mutual",
+    "slug": "aurora-mutual-fixed-saver-home-loan",
+    "name": "Fixed Saver Home Loan",
+    "type": "Fixed",
+    "summary": "A two-year fixed option aimed at borrowers who want payment certainty and a competitive upfront price.",
+    "heroMetric": {
+      "label": "2-year fixed",
+      "value": "5.59% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "5.76% p.a."
+    },
+    "score": 4.6,
+    "featured": true,
+    "awardBadge": "Award winner",
+    "comparisonPoints": [
+      {
+        "label": "Fixed term",
+        "value": "24 months"
+      },
+      {
+        "label": "Fees",
+        "value": "Low ongoing fee"
+      },
+      {
+        "label": "Redraw",
+        "value": "Limited"
+      }
+    ],
+    "features": [
+      "Rate lock option",
+      "Split-loan upgrade path",
+      "Offset on variable split"
+    ],
+    "tags": [
+      "Fixed",
+      "Budget certainty"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-home-loans-3",
+    "categorySlug": "home-loans",
+    "provider": "Coastal Lending",
+    "slug": "coastal-lending-refinance-cashback-home-loan",
+    "name": "Refinance Cashback Home Loan",
+    "type": "Refinance",
+    "summary": "A refinance-focused loan with strong variable pricing and a small cashback incentive for eligible switchers.",
+    "heroMetric": {
+      "label": "Refinance rate",
+      "value": "5.71% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "5.86% p.a."
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": "Popular",
+    "comparisonPoints": [
+      {
+        "label": "Cashback",
+        "value": "$2,000"
+      },
+      {
+        "label": "Offset",
+        "value": "Available"
+      },
+      {
+        "label": "Application",
+        "value": "Online tracking"
+      }
+    ],
+    "features": [
+      "Fast digital document upload",
+      "Extra repayment friendly",
+      "Dedicated refinance team"
+    ],
+    "tags": [
+      "Cashback",
+      "Refinance"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-savings-accounts-1",
+    "categorySlug": "savings-accounts",
+    "provider": "Pine Savings",
+    "slug": "pine-savings-high-bonus-saver",
+    "name": "High Bonus Saver",
+    "type": "Savings",
+    "summary": "Built for disciplined savers who can meet a deposit condition each month and avoid dipping into the balance.",
+    "heroMetric": {
+      "label": "Bonus rate",
+      "value": "5.20% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Monthly deposit",
+      "value": "$200 required"
+    },
+    "score": 4.7,
+    "featured": true,
+    "awardBadge": "Savings favourite",
+    "comparisonPoints": [
+      {
+        "label": "Bonus criteria",
+        "value": "Deposit + no withdrawal"
+      },
+      {
+        "label": "Minimum balance",
+        "value": "$0"
+      },
+      {
+        "label": "App features",
+        "value": "Goal tracking"
+      }
+    ],
+    "features": [
+      "No monthly account fee",
+      "Savings jars",
+      "Instant transfers"
+    ],
+    "tags": [
+      "Bonus rate",
+      "Emergency fund"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-savings-accounts-2",
+    "categorySlug": "savings-accounts",
+    "provider": "Elevate Bank",
+    "slug": "elevate-bank-goal-tracker-savings",
+    "name": "Goal Tracker Savings",
+    "type": "Savings",
+    "summary": "A simple savings account with a lower hurdle to earn a decent bonus rate and good in-app nudges.",
+    "heroMetric": {
+      "label": "Bonus rate",
+      "value": "5.05% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Withdrawal rule",
+      "value": "1 free withdrawal"
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Base rate",
+        "value": "0.55% p.a."
+      },
+      {
+        "label": "Bonus criteria",
+        "value": "Deposit only"
+      },
+      {
+        "label": "Minimum age",
+        "value": "18+"
+      }
+    ],
+    "features": [
+      "Round-up support",
+      "Named goal spaces",
+      "Linked debit card views"
+    ],
+    "tags": [
+      "Goal tracking",
+      "Low hassle"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-savings-accounts-3",
+    "categorySlug": "savings-accounts",
+    "provider": "Harbour Mutual",
+    "slug": "harbour-mutual-everyday-plus-saver",
+    "name": "Everyday Plus Saver",
+    "type": "Savings",
+    "summary": "A hybrid everyday-plus-saver experience that suits households wanting easy visibility across spending and savings.",
+    "heroMetric": {
+      "label": "Ongoing rate",
+      "value": "4.65% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Card fee",
+      "value": "$0"
+    },
+    "score": 4.3,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Intro bonus",
+        "value": "3 months"
+      },
+      {
+        "label": "ATM access",
+        "value": "Linked account"
+      },
+      {
+        "label": "Alerts",
+        "value": "Real-time"
+      }
+    ],
+    "features": [
+      "Shared savings views",
+      "Budgeting alerts",
+      "Fast setup"
+    ],
+    "tags": [
+      "Flexible access",
+      "Linked banking"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-term-deposits-1",
+    "categorySlug": "term-deposits",
+    "provider": "Cedar Bank",
+    "slug": "cedar-bank-12-month-term-deposit",
+    "name": "12 Month Term Deposit",
+    "type": "Term deposit",
+    "summary": "A clean 12-month option for savers looking for a fixed return and straightforward onboarding.",
+    "heroMetric": {
+      "label": "12-month term",
+      "value": "4.85% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Minimum deposit",
+      "value": "$5,000"
+    },
+    "score": 4.6,
+    "featured": true,
+    "awardBadge": "Rate leader",
+    "comparisonPoints": [
+      {
+        "label": "Interest",
+        "value": "At maturity"
+      },
+      {
+        "label": "Rollover",
+        "value": "Optional"
+      },
+      {
+        "label": "Channel",
+        "value": "Online or branch"
+      }
+    ],
+    "features": [
+      "No monthly fee",
+      "Simple maturity instructions",
+      "SMS maturity reminders"
+    ],
+    "tags": [
+      "12 months",
+      "Fixed return"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-term-deposits-2",
+    "categorySlug": "term-deposits",
+    "provider": "Ridge Finance",
+    "slug": "ridge-finance-9-month-online-term-deposit",
+    "name": "9 Month Online Term Deposit",
+    "type": "Term deposit",
+    "summary": "A shorter-term option for savers who want a competitive rate without locking away funds for a full year.",
+    "heroMetric": {
+      "label": "9-month term",
+      "value": "4.78% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Minimum deposit",
+      "value": "$1,000"
+    },
+    "score": 4.4,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Interest",
+        "value": "Monthly option"
+      },
+      {
+        "label": "Rollover",
+        "value": "Manual"
+      },
+      {
+        "label": "Joint account",
+        "value": "Supported"
+      }
+    ],
+    "features": [
+      "Online application",
+      "Flexible payout instructions",
+      "Low minimum balance"
+    ],
+    "tags": [
+      "Short term",
+      "Online only"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-term-deposits-3",
+    "categorySlug": "term-deposits",
+    "provider": "Horizon Credit Union",
+    "slug": "horizon-credit-union-18-month-community-deposit",
+    "name": "18 Month Community Deposit",
+    "type": "Term deposit",
+    "summary": "A slightly longer term deposit aimed at savers prioritising rate certainty and member-owned banking.",
+    "heroMetric": {
+      "label": "18-month term",
+      "value": "4.72% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Interest payout",
+      "value": "Monthly"
+    },
+    "score": 4.3,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Maturity",
+        "value": "18 months"
+      },
+      {
+        "label": "Deposit size",
+        "value": "$10,000+"
+      },
+      {
+        "label": "Access",
+        "value": "Branch assist"
+      }
+    ],
+    "features": [
+      "Member support team",
+      "Choice of payout frequency",
+      "Clear maturity notices"
+    ],
+    "tags": [
+      "Member-owned",
+      "Longer term"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-personal-loans-1",
+    "categorySlug": "personal-loans",
+    "provider": "Orbit Finance",
+    "slug": "orbit-finance-everyday-unsecured-loan",
+    "name": "Everyday Unsecured Loan",
+    "type": "Unsecured",
+    "summary": "A straightforward unsecured personal loan for debt consolidation or large planned purchases.",
+    "heroMetric": {
+      "label": "Headline rate",
+      "value": "8.49% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "9.12% p.a."
+    },
+    "score": 4.6,
+    "featured": true,
+    "awardBadge": "Popular",
+    "comparisonPoints": [
+      {
+        "label": "Loan amount",
+        "value": "$5k - $50k"
+      },
+      {
+        "label": "Term",
+        "value": "2 - 7 years"
+      },
+      {
+        "label": "Early repayment",
+        "value": "Allowed"
+      }
+    ],
+    "features": [
+      "No monthly fee after setup",
+      "Extra repayments supported",
+      "Fast pre-check"
+    ],
+    "tags": [
+      "Unsecured",
+      "Debt consolidation"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-personal-loans-2",
+    "categorySlug": "personal-loans",
+    "provider": "Unison Bank",
+    "slug": "unison-bank-secured-choice-loan",
+    "name": "Secured Choice Loan",
+    "type": "Secured",
+    "summary": "A lower-rate secured loan for borrowers comfortable nominating an asset to reduce pricing.",
+    "heroMetric": {
+      "label": "Headline rate",
+      "value": "7.20% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "7.68% p.a."
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": "Low-cost",
+    "comparisonPoints": [
+      {
+        "label": "Loan amount",
+        "value": "$10k - $75k"
+      },
+      {
+        "label": "Security",
+        "value": "Vehicle or asset"
+      },
+      {
+        "label": "Term",
+        "value": "1 - 5 years"
+      }
+    ],
+    "features": [
+      "Lower setup fee",
+      "Flexible repayment date",
+      "Phone support"
+    ],
+    "tags": [
+      "Secured",
+      "Lower rate"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-personal-loans-3",
+    "categorySlug": "personal-loans",
+    "provider": "Latitude Grove",
+    "slug": "latitude-grove-renovation-personal-loan",
+    "name": "Renovation Personal Loan",
+    "type": "Fixed",
+    "summary": "Tailored for planned home upgrades with a competitive fixed-rate structure and predictable repayments.",
+    "heroMetric": {
+      "label": "Fixed rate",
+      "value": "8.95% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "9.41% p.a."
+    },
+    "score": 4.2,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Repayments",
+        "value": "Fixed monthly"
+      },
+      {
+        "label": "Funds release",
+        "value": "Single lump sum"
+      },
+      {
+        "label": "Approval",
+        "value": "24-48 hours"
+      }
+    ],
+    "features": [
+      "Project budgeting guide",
+      "No redraw confusion",
+      "Digital document uploads"
+    ],
+    "tags": [
+      "Fixed",
+      "Renovations"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-car-loans-1",
+    "categorySlug": "car-loans",
+    "provider": "DriveFirst",
+    "slug": "drivefirst-new-car-saver-loan",
+    "name": "New Car Saver Loan",
+    "type": "New car",
+    "summary": "A competitive new-car loan with clean pricing and optional pre-approval for dealership visits.",
+    "heroMetric": {
+      "label": "From",
+      "value": "6.85% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "7.32% p.a."
+    },
+    "score": 4.7,
+    "featured": true,
+    "awardBadge": "Top value",
+    "comparisonPoints": [
+      {
+        "label": "Vehicle age",
+        "value": "New only"
+      },
+      {
+        "label": "Loan amount",
+        "value": "$10k - $90k"
+      },
+      {
+        "label": "Balloon",
+        "value": "Optional"
+      }
+    ],
+    "features": [
+      "Dealer-ready pre-approval",
+      "Fast settlement",
+      "No monthly fee"
+    ],
+    "tags": [
+      "New car",
+      "Pre-approval"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-car-loans-2",
+    "categorySlug": "car-loans",
+    "provider": "Northern Credit",
+    "slug": "northern-credit-used-car-flex-loan",
+    "name": "Used Car Flex Loan",
+    "type": "Used car",
+    "summary": "A used-car focused option balancing rate competitiveness with flexible term lengths.",
+    "heroMetric": {
+      "label": "From",
+      "value": "7.55% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "8.01% p.a."
+    },
+    "score": 4.4,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Vehicle age",
+        "value": "Up to 7 years"
+      },
+      {
+        "label": "Term",
+        "value": "2 - 7 years"
+      },
+      {
+        "label": "Deposit",
+        "value": "Optional"
+      }
+    ],
+    "features": [
+      "No early repayment penalty",
+      "Weekend support",
+      "Balloon available"
+    ],
+    "tags": [
+      "Used car",
+      "Flexible term"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-car-loans-3",
+    "categorySlug": "car-loans",
+    "provider": "Velocity Bank",
+    "slug": "velocity-bank-ev-advantage-loan",
+    "name": "EV Advantage Loan",
+    "type": "EV",
+    "summary": "A sustainability-positioned finance option for electric vehicles with discounted pricing and clear fee settings.",
+    "heroMetric": {
+      "label": "EV rate",
+      "value": "6.49% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Comparison rate",
+      "value": "6.92% p.a."
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": "EV pick",
+    "comparisonPoints": [
+      {
+        "label": "Vehicle type",
+        "value": "EV only"
+      },
+      {
+        "label": "Green perk",
+        "value": "Rate discount"
+      },
+      {
+        "label": "Charging guide",
+        "value": "Included"
+      }
+    ],
+    "features": [
+      "Offset monthly payments with balloon",
+      "Digital application",
+      "EV buying checklist"
+    ],
+    "tags": [
+      "EV",
+      "Discounted"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-credit-cards-1",
+    "categorySlug": "credit-cards",
+    "provider": "Zenith Rewards",
+    "slug": "zenith-rewards-altitude-rewards-card",
+    "name": "Altitude Rewards Card",
+    "type": "Rewards",
+    "summary": "A premium-ish rewards card for spenders who can extract value from points without carrying a balance.",
+    "heroMetric": {
+      "label": "Annual fee",
+      "value": "$295"
+    },
+    "secondaryMetric": {
+      "label": "Points earn",
+      "value": "1.25 pts / $1"
+    },
+    "score": 4.6,
+    "featured": true,
+    "awardBadge": "Rewards winner",
+    "comparisonPoints": [
+      {
+        "label": "Travel credit",
+        "value": "$150 yearly"
+      },
+      {
+        "label": "Foreign fees",
+        "value": "0%"
+      },
+      {
+        "label": "Intro bonus",
+        "value": "90k points"
+      }
+    ],
+    "features": [
+      "Airport lounge passes",
+      "Mobile wallet ready",
+      "Travel insurance included"
+    ],
+    "tags": [
+      "Rewards",
+      "Travel"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-credit-cards-2",
+    "categorySlug": "credit-cards",
+    "provider": "Everyday Card Co",
+    "slug": "everyday-card-co-low-rate-everyday-card",
+    "name": "Low Rate Everyday Card",
+    "type": "Low rate",
+    "summary": "A lower-rate everyday credit card for households focused on minimising interest and avoiding unnecessary complexity.",
+    "heroMetric": {
+      "label": "Purchase rate",
+      "value": "12.49% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Annual fee",
+      "value": "$59"
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": "Low rate",
+    "comparisonPoints": [
+      {
+        "label": "Interest-free days",
+        "value": "55 days"
+      },
+      {
+        "label": "Late fee",
+        "value": "Low"
+      },
+      {
+        "label": "Balance transfer",
+        "value": "Optional"
+      }
+    ],
+    "features": [
+      "Simple fee structure",
+      "Extra cardholder support",
+      "Spending alerts"
+    ],
+    "tags": [
+      "Low rate",
+      "No frills"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-credit-cards-3",
+    "categorySlug": "credit-cards",
+    "provider": "Traveller Elite",
+    "slug": "traveller-elite-balance-transfer-travel-card",
+    "name": "Balance Transfer Travel Card",
+    "type": "Balance transfer",
+    "summary": "A hybrid card pairing a balance-transfer window with travel-friendly features for organised cardholders.",
+    "heroMetric": {
+      "label": "Balance transfer",
+      "value": "20 months"
+    },
+    "secondaryMetric": {
+      "label": "Transfer fee",
+      "value": "1.5%"
+    },
+    "score": 4.3,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Annual fee",
+        "value": "$149"
+      },
+      {
+        "label": "Points earn",
+        "value": "0.75 pts / $1"
+      },
+      {
+        "label": "FX fee",
+        "value": "0%"
+      }
+    ],
+    "features": [
+      "Travel insurance",
+      "Repayment reminders",
+      "Flexible instalment plans"
+    ],
+    "tags": [
+      "Balance transfer",
+      "Travel perks"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-bank-accounts-1",
+    "categorySlug": "bank-accounts",
+    "provider": "Flow Bank",
+    "slug": "flow-bank-smart-everyday-account",
+    "name": "Smart Everyday Account",
+    "type": "Transaction",
+    "summary": "A fee-free everyday account with strong app controls and simple spending buckets.",
+    "heroMetric": {
+      "label": "Monthly fee",
+      "value": "$0"
+    },
+    "secondaryMetric": {
+      "label": "ATM network",
+      "value": "Major banks"
+    },
+    "score": 4.7,
+    "featured": true,
+    "awardBadge": "Everyday pick",
+    "comparisonPoints": [
+      {
+        "label": "Card controls",
+        "value": "On/off + limits"
+      },
+      {
+        "label": "PayID",
+        "value": "Yes"
+      },
+      {
+        "label": "Cashflow tools",
+        "value": "Built in"
+      }
+    ],
+    "features": [
+      "Instant notifications",
+      "Savings spaces",
+      "Joint access"
+    ],
+    "tags": [
+      "Fee-free",
+      "App-first"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-bank-accounts-2",
+    "categorySlug": "bank-accounts",
+    "provider": "Pocket Mutual",
+    "slug": "pocket-mutual-classic-transaction-plus",
+    "name": "Classic Transaction Plus",
+    "type": "Transaction",
+    "summary": "An everyday banking account with branch access, decent app support, and easy salary-deposit workflows.",
+    "heroMetric": {
+      "label": "Monthly fee",
+      "value": "$0"
+    },
+    "secondaryMetric": {
+      "label": "Cash deposits",
+      "value": "Supported"
+    },
+    "score": 4.4,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "OSKO",
+        "value": "Supported"
+      },
+      {
+        "label": "Overdrawn fee",
+        "value": "Low"
+      },
+      {
+        "label": "International",
+        "value": "Optional card"
+      }
+    ],
+    "features": [
+      "Budget categories",
+      "Card replacement in-app",
+      "Strong customer support"
+    ],
+    "tags": [
+      "Branch access",
+      "Salary deposit"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-bank-accounts-3",
+    "categorySlug": "bank-accounts",
+    "provider": "Riverline",
+    "slug": "riverline-digital-everyday-hub",
+    "name": "Digital Everyday Hub",
+    "type": "Transaction",
+    "summary": "A clean digital-first account designed around salary splitting, bills, and linked savings visibility.",
+    "heroMetric": {
+      "label": "Monthly fee",
+      "value": "$5 or $0 with deposit"
+    },
+    "secondaryMetric": {
+      "label": "Digital card",
+      "value": "Instant"
+    },
+    "score": 4.3,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Salary split",
+        "value": "Available"
+      },
+      {
+        "label": "Kids views",
+        "value": "No"
+      },
+      {
+        "label": "Overdraft",
+        "value": "No"
+      }
+    ],
+    "features": [
+      "Auto-transfer rules",
+      "Shared household notes",
+      "Low-friction setup"
+    ],
+    "tags": [
+      "Budgeting",
+      "Linked savings"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-insurance-1",
+    "categorySlug": "insurance",
+    "provider": "CoverWise",
+    "slug": "coverwise-comprehensive-car-cover-snapshot",
+    "name": "Comprehensive Car Cover Snapshot",
+    "type": "Car insurance",
+    "summary": "A comparison snapshot of a comprehensive car policy positioned around flexible excess choices and roadside extras.",
+    "heroMetric": {
+      "label": "From",
+      "value": "$78 / mo"
+    },
+    "secondaryMetric": {
+      "label": "Standard excess",
+      "value": "$800"
+    },
+    "score": 4.4,
+    "featured": true,
+    "awardBadge": "Insurance pick",
+    "comparisonPoints": [
+      {
+        "label": "Agreed value",
+        "value": "Optional"
+      },
+      {
+        "label": "Hire car",
+        "value": "Optional"
+      },
+      {
+        "label": "Claims",
+        "value": "24/7 digital"
+      }
+    ],
+    "features": [
+      "Flexible excess settings",
+      "Glass cover option",
+      "Strong digital claims flow"
+    ],
+    "tags": [
+      "Comprehensive",
+      "Roadside"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-insurance-2",
+    "categorySlug": "insurance",
+    "provider": "Shelter Mutual",
+    "slug": "shelter-mutual-home-cover-plus-snapshot",
+    "name": "Home Cover Plus Snapshot",
+    "type": "Home insurance",
+    "summary": "A home-insurance snapshot focused on broad cover and clear optional extras for households that want more certainty.",
+    "heroMetric": {
+      "label": "From",
+      "value": "$112 / mo"
+    },
+    "secondaryMetric": {
+      "label": "Building cover",
+      "value": "Up to selected sum"
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Flood option",
+        "value": "Available"
+      },
+      {
+        "label": "Accidental damage",
+        "value": "Add-on"
+      },
+      {
+        "label": "Excess",
+        "value": "$500+"
+      }
+    ],
+    "features": [
+      "Emergency trades hotline",
+      "Temporary accommodation option",
+      "Simple online quote"
+    ],
+    "tags": [
+      "Home insurance",
+      "Optional extras"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-insurance-3",
+    "categorySlug": "insurance",
+    "provider": "Roadsure",
+    "slug": "roadsure-annual-travel-cover-snapshot",
+    "name": "Annual Travel Cover Snapshot",
+    "type": "Travel insurance",
+    "summary": "An annual travel insurance snapshot built for frequent travellers who want convenience and flexible cover limits.",
+    "heroMetric": {
+      "label": "From",
+      "value": "$29 / mo"
+    },
+    "secondaryMetric": {
+      "label": "Trip cover",
+      "value": "Annual multi-trip"
+    },
+    "score": 4.2,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Medical",
+        "value": "Unlimited"
+      },
+      {
+        "label": "Excess",
+        "value": "$250"
+      },
+      {
+        "label": "Cover region",
+        "value": "Worldwide"
+      }
+    ],
+    "features": [
+      "Family upgrade option",
+      "Sports pack add-on",
+      "Fast claims app"
+    ],
+    "tags": [
+      "Travel insurance",
+      "Frequent travel"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-energy-1",
+    "categorySlug": "energy",
+    "provider": "BrightGrid",
+    "slug": "brightgrid-balanced-saver-energy-plan",
+    "name": "Balanced Saver Energy Plan",
+    "type": "Electricity",
+    "summary": "A household energy plan snapshot designed for cost-conscious homes wanting stable value without too much complexity.",
+    "heroMetric": {
+      "label": "Est. monthly bill",
+      "value": "$162"
+    },
+    "secondaryMetric": {
+      "label": "Green energy",
+      "value": "25%"
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": "Value plan",
+    "comparisonPoints": [
+      {
+        "label": "Solar feed-in",
+        "value": "Available"
+      },
+      {
+        "label": "Exit fee",
+        "value": "None"
+      },
+      {
+        "label": "App billing",
+        "value": "Yes"
+      }
+    ],
+    "features": [
+      "Bill smoothing tools",
+      "Usage insights",
+      "Online-only discount"
+    ],
+    "tags": [
+      "Electricity",
+      "Value"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-energy-2",
+    "categorySlug": "energy",
+    "provider": "BluePeak Energy",
+    "slug": "bluepeak-energy-green-home-bundle",
+    "name": "Green Home Bundle",
+    "type": "Electricity",
+    "summary": "A greener-positioned plan with stronger renewable settings and digital usage insights for engaged households.",
+    "heroMetric": {
+      "label": "Est. monthly bill",
+      "value": "$174"
+    },
+    "secondaryMetric": {
+      "label": "Green energy",
+      "value": "100%"
+    },
+    "score": 4.4,
+    "featured": true,
+    "awardBadge": "Green pick",
+    "comparisonPoints": [
+      {
+        "label": "Bill frequency",
+        "value": "Monthly"
+      },
+      {
+        "label": "Loyalty perk",
+        "value": "Annual review"
+      },
+      {
+        "label": "Bundle",
+        "value": "Gas add-on"
+      }
+    ],
+    "features": [
+      "Carbon tracking view",
+      "Solar-friendly plan",
+      "Simple switching flow"
+    ],
+    "tags": [
+      "Green energy",
+      "Bundle"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-energy-3",
+    "categorySlug": "energy",
+    "provider": "Evergreen Power",
+    "slug": "evergreen-power-gas-electricity-duo",
+    "name": "Gas & Electricity Duo",
+    "type": "Energy bundle",
+    "summary": "A dual-fuel snapshot built for households that prefer one provider relationship and predictable billing support.",
+    "heroMetric": {
+      "label": "Est. monthly bill",
+      "value": "$189"
+    },
+    "secondaryMetric": {
+      "label": "Dual fuel",
+      "value": "Yes"
+    },
+    "score": 4.2,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Paper bills",
+        "value": "Optional"
+      },
+      {
+        "label": "Support",
+        "value": "Phone + chat"
+      },
+      {
+        "label": "Discount",
+        "value": "Pay on time"
+      }
+    ],
+    "features": [
+      "Combined billing",
+      "Flexible payment dates",
+      "Usage trend alerts"
+    ],
+    "tags": [
+      "Dual fuel",
+      "Bundle"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-broadband-1",
+    "categorySlug": "broadband",
+    "provider": "FibreWave",
+    "slug": "fibrewave-home-250-broadband-plan",
+    "name": "Home 250 Broadband Plan",
+    "type": "Broadband",
+    "summary": "A strong-value high-speed plan for heavy streaming households and hybrid work setups.",
+    "heroMetric": {
+      "label": "Typical evening speed",
+      "value": "250 Mbps"
+    },
+    "secondaryMetric": {
+      "label": "From",
+      "value": "$89 / mo"
+    },
+    "score": 4.7,
+    "featured": true,
+    "awardBadge": "Fast value",
+    "comparisonPoints": [
+      {
+        "label": "Modem",
+        "value": "BYO or included"
+      },
+      {
+        "label": "Contract",
+        "value": "No lock-in"
+      },
+      {
+        "label": "Setup",
+        "value": "Free on promo"
+      }
+    ],
+    "features": [
+      "Fast support chat",
+      "Family streaming friendly",
+      "Promo pricing"
+    ],
+    "tags": [
+      "High speed",
+      "WFH"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-broadband-2",
+    "categorySlug": "broadband",
+    "provider": "MetroNet",
+    "slug": "metronet-everyday-100-broadband-plan",
+    "name": "Everyday 100 Broadband Plan",
+    "type": "Broadband",
+    "summary": "A balanced speed-tier option for families that want enough headroom for multiple users without premium pricing.",
+    "heroMetric": {
+      "label": "Typical evening speed",
+      "value": "100 Mbps"
+    },
+    "secondaryMetric": {
+      "label": "From",
+      "value": "$79 / mo"
+    },
+    "score": 4.5,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Setup fee",
+        "value": "$0"
+      },
+      {
+        "label": "Contract",
+        "value": "No lock-in"
+      },
+      {
+        "label": "Support",
+        "value": "7 days"
+      }
+    ],
+    "features": [
+      "Modem add-on available",
+      "Simple online dashboard",
+      "Strong mid-tier value"
+    ],
+    "tags": [
+      "Balanced",
+      "Family"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-broadband-3",
+    "categorySlug": "broadband",
+    "provider": "Pulse Broadband",
+    "slug": "pulse-broadband-starter-50-plan",
+    "name": "Starter 50 Plan",
+    "type": "Broadband",
+    "summary": "An entry-level broadband plan for smaller households or lighter usage profiles.",
+    "heroMetric": {
+      "label": "Typical evening speed",
+      "value": "50 Mbps"
+    },
+    "secondaryMetric": {
+      "label": "From",
+      "value": "$69 / mo"
+    },
+    "score": 4.2,
+    "featured": false,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Setup",
+        "value": "$99"
+      },
+      {
+        "label": "Contract",
+        "value": "Month to month"
+      },
+      {
+        "label": "Best for",
+        "value": "1-2 users"
+      }
+    ],
+    "features": [
+      "Budget-friendly pricing",
+      "Self-service troubleshooting",
+      "Optional mesh add-on"
+    ],
+    "tags": [
+      "Entry level",
+      "Budget"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-business-1",
+    "categorySlug": "business",
+    "provider": "Ledger Bank",
+    "slug": "ledger-bank-business-flow-account",
+    "name": "Business Flow Account",
+    "type": "Business account",
+    "summary": "A business account snapshot focused on fee predictability, multi-user access, and simple cashflow visibility.",
+    "heroMetric": {
+      "label": "Monthly fee",
+      "value": "$0"
+    },
+    "secondaryMetric": {
+      "label": "Transfers",
+      "value": "Unlimited local"
+    },
+    "score": 4.7,
+    "featured": true,
+    "awardBadge": "Business pick",
+    "comparisonPoints": [
+      {
+        "label": "Integrations",
+        "value": "Xero + MYOB"
+      },
+      {
+        "label": "Users",
+        "value": "Multi-user"
+      },
+      {
+        "label": "Cards",
+        "value": "Virtual + physical"
+      }
+    ],
+    "features": [
+      "Live cashflow dashboard",
+      "Approval rules",
+      "Invoice tagging"
+    ],
+    "tags": [
+      "Business account",
+      "Cashflow"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-business-2",
+    "categorySlug": "business",
+    "provider": "Thrive Capital",
+    "slug": "thrive-capital-working-capital-line",
+    "name": "Working Capital Line",
+    "type": "Business lending",
+    "summary": "A business funding option for managing uneven cashflow with cleaner pricing visibility than some merchant products.",
+    "heroMetric": {
+      "label": "Overdraft rate",
+      "value": "8.40% p.a."
+    },
+    "secondaryMetric": {
+      "label": "Setup fee",
+      "value": "$0 on promo"
+    },
+    "score": 4.4,
+    "featured": true,
+    "awardBadge": null,
+    "comparisonPoints": [
+      {
+        "label": "Limit",
+        "value": "Up to $150k"
+      },
+      {
+        "label": "Drawdowns",
+        "value": "As needed"
+      },
+      {
+        "label": "Term",
+        "value": "Revolving"
+      }
+    ],
+    "features": [
+      "Fast eligibility pre-check",
+      "Dedicated business team",
+      "Usage-based borrowing"
+    ],
+    "tags": [
+      "Working capital",
+      "Flexible"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "prod-business-3",
+    "categorySlug": "business",
+    "provider": "Atlas Business",
+    "slug": "atlas-business-expense-rewards-card",
+    "name": "Expense Rewards Card",
+    "type": "Business card",
+    "summary": "A business credit-card snapshot suited to growing teams that want spend controls and usable points value.",
+    "heroMetric": {
+      "label": "Annual fee",
+      "value": "$249"
+    },
+    "secondaryMetric": {
+      "label": "Employee cards",
+      "value": "Up to 10 included"
+    },
+    "score": 4.3,
+    "featured": true,
+    "awardBadge": "Team travel",
+    "comparisonPoints": [
+      {
+        "label": "Points",
+        "value": "1 pt / $1"
+      },
+      {
+        "label": "Reporting",
+        "value": "Category export"
+      },
+      {
+        "label": "Travel fee",
+        "value": "0% FX"
+      }
+    ],
+    "features": [
+      "Receipt capture",
+      "Role-based card limits",
+      "Monthly spend insights"
+    ],
+    "tags": [
+      "Business card",
+      "Spend controls"
+    ],
+    "ctaLabel": "View comparison",
+    "updatedAt": "2026-03-01"
+  }
+]

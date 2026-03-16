@@ -1,0 +1,486 @@
+[
+  {
+    "id": "news-variable-mortgage-rate-competition-tightens",
+    "slug": "variable-mortgage-rate-competition-tightens",
+    "type": "news",
+    "title": "Variable mortgage competition tightens as lenders sharpen refinance positioning",
+    "excerpt": "Several lenders in our demo market snapshot have leaned harder into refinance messaging, making feature quality as important as the headline mortgage rate.",
+    "categorySlugs": [
+      "home-loans"
+    ],
+    "tags": [
+      "home loans",
+      "refinancing",
+      "rates"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-03-08",
+    "readTime": "3 min read",
+    "featured": true,
+    "coverLabel": "Mortgage update",
+    "content": [
+      {
+        "heading": "What changed",
+        "paragraphs": [
+          "In this demo newsroom snapshot, refinance competition is increasingly tied to process promises, cashback framing, and feature-led messaging rather than rate cuts alone.",
+          "That means borrowers should look beyond the hero number and review whether the product still works after the promotional angle fades."
+        ],
+        "bullets": [
+          "Cashback language remains common.",
+          "Digital switching promises are more prominent.",
+          "Feature quality is a bigger differentiator."
+        ]
+      },
+      {
+        "heading": "Why it matters",
+        "paragraphs": [
+          "When a market becomes more promotion-heavy, shortlist quality depends on comparing long-run value, not just the initial offer framing.",
+          "Borrowers with strong equity positions may still find worthwhile savings, but only if the structure suits the next few years."
+        ],
+        "bullets": [
+          "Review the post-promo value.",
+          "Compare offset and redraw settings.",
+          "Estimate switching friction."
+        ]
+      },
+      {
+        "heading": "What to watch next",
+        "paragraphs": [
+          "Refinance narratives often accelerate when lenders want cleaner acquisition channels. Keep an eye on how many offers are backed by genuinely strong core pricing."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Variable mortgage competition tightens as lenders sharpen refinance positioning",
+      "description": "Several lenders in our demo market snapshot have leaned harder into refinance messaging, making feature quality as important as the headline mortgage rate.",
+      "keywords": [
+        "home loans",
+        "refinancing",
+        "rates"
+      ]
+    }
+  },
+  {
+    "id": "news-high-yield-savings-bonuses-shorten",
+    "slug": "high-yield-savings-bonuses-shorten",
+    "type": "news",
+    "title": "High-yield savings bonuses are getting shorter and more conditional",
+    "excerpt": "Bonus-rate savings offers still look attractive, but the trade-off between a headline rate and account effort is becoming more obvious.",
+    "categorySlugs": [
+      "savings-accounts",
+      "bank-accounts"
+    ],
+    "tags": [
+      "savings",
+      "bonus rates",
+      "banking"
+    ],
+    "author": "Sam Bennett",
+    "publishedAt": "2026-03-01",
+    "readTime": "3 min read",
+    "featured": true,
+    "coverLabel": "Savings news",
+    "content": [
+      {
+        "heading": "The pattern",
+        "paragraphs": [
+          "More savings products are leaning on short-lived introductory windows or bonus conditions that require careful monthly behaviour.",
+          "For disciplined savers that can still be fine, but the gap between a headline rate and a sustainable long-run rate matters more than ever."
+        ],
+        "bullets": [
+          "Intro windows feel shorter.",
+          "Condition-heavy products are more visible.",
+          "Ongoing value deserves closer scrutiny."
+        ]
+      },
+      {
+        "heading": "How to compare",
+        "paragraphs": [
+          "Treat bonus savings accounts like an operating system choice. The better product is the one you can realistically optimise month after month.",
+          "If you will not meet the conditions, a lower but steadier option may deliver better practical value."
+        ],
+        "bullets": [
+          "Look at the base rate.",
+          "Check deposit and withdrawal rules.",
+          "Match the account to your habits."
+        ]
+      },
+      {
+        "heading": "Shortlist signal",
+        "paragraphs": [
+          "In a more conditional market, app nudges and account visibility become meaningful differentiators because they help users stay on track."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "High-yield savings bonuses are getting shorter and more conditional",
+      "description": "Bonus-rate savings offers still look attractive, but the trade-off between a headline rate and account effort is becoming more obvious.",
+      "keywords": [
+        "savings",
+        "bonus rates",
+        "banking"
+      ]
+    }
+  },
+  {
+    "id": "news-term-deposit-rates-stay-competitive",
+    "slug": "term-deposit-rates-stay-competitive",
+    "type": "news",
+    "title": "Term deposit rates stay competitive for savers seeking fixed-return certainty",
+    "excerpt": "Our demo term-deposit watch suggests shorter and medium terms remain attractive for savers who want predictable returns without taking market risk.",
+    "categorySlugs": [
+      "term-deposits"
+    ],
+    "tags": [
+      "term deposits",
+      "savings",
+      "fixed returns"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-02-24",
+    "readTime": "2 min read",
+    "featured": false,
+    "coverLabel": "Rate watch",
+    "content": [
+      {
+        "heading": "The takeaway",
+        "paragraphs": [
+          "Fixed-return products remain attractive for savers who prioritise certainty and want an alternative to constantly managing savings-account bonus rules.",
+          "Shorter and medium terms continue to feel especially useful for households balancing yield with some liquidity."
+        ],
+        "bullets": [
+          "6 to 12 months stays compelling.",
+          "Laddering remains relevant.",
+          "Maturity handling still matters."
+        ]
+      },
+      {
+        "heading": "What to compare",
+        "paragraphs": [
+          "Rate still matters, but minimum balance, interest payout timing, and rollover controls should remain on the checklist."
+        ],
+        "bullets": [
+          "Term length",
+          "Minimum deposit",
+          "Interest timing"
+        ]
+      },
+      {
+        "heading": "Next watchpoint",
+        "paragraphs": [
+          "If shorter terms remain well supported, savers may keep favouring ladder structures over very long lock-in periods."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Term deposit rates stay competitive for savers seeking fixed-return certainty",
+      "description": "Our demo term-deposit watch suggests shorter and medium terms remain attractive for savers who want predictable returns without taking market risk.",
+      "keywords": [
+        "term deposits",
+        "savings",
+        "fixed returns"
+      ]
+    }
+  },
+  {
+    "id": "news-lenders-push-ev-car-loan-discounts",
+    "slug": "lenders-push-ev-car-loan-discounts",
+    "type": "news",
+    "title": "Lenders push EV car-loan discounts as cleaner transport finance gets more visible",
+    "excerpt": "Electric-vehicle finance positioning is showing up more often in product messaging, with discounts and sustainability branding both in play.",
+    "categorySlugs": [
+      "car-loans"
+    ],
+    "tags": [
+      "car loans",
+      "EV",
+      "discounts"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-02-27",
+    "readTime": "2 min read",
+    "featured": false,
+    "coverLabel": "Auto finance",
+    "content": [
+      {
+        "heading": "The shift",
+        "paragraphs": [
+          "Electric-vehicle finance is moving from niche positioning into a more visible comparison angle, especially where lenders want to differentiate their lending story.",
+          "Some products lean on rate discounts, while others rely more on branding and supporting content."
+        ],
+        "bullets": [
+          "EV categories are easier to spot.",
+          "Promotional language is growing.",
+          "Policy fit still matters more than branding."
+        ]
+      },
+      {
+        "heading": "What buyers should do",
+        "paragraphs": [
+          "Compare EV-labelled products against the best non-EV alternatives to see whether the sustainability framing is backed by real value."
+        ],
+        "bullets": [
+          "Check the real rate",
+          "Review fee settings",
+          "Compare balloon structures"
+        ]
+      },
+      {
+        "heading": "Broader meaning",
+        "paragraphs": [
+          "As more lenders segment products by vehicle type, comparison pages need enough structure to keep the shortlist clean and realistic."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Lenders push EV car-loan discounts as cleaner transport finance gets more visible",
+      "description": "Electric-vehicle finance positioning is showing up more often in product messaging, with discounts and sustainability branding both in play.",
+      "keywords": [
+        "car loans",
+        "EV",
+        "discounts"
+      ]
+    }
+  },
+  {
+    "id": "news-credit-card-intro-offers-shift-to-fee-waivers",
+    "slug": "credit-card-intro-offers-shift-to-fee-waivers",
+    "type": "news",
+    "title": "Credit card intro offers are shifting from giant points headlines to cleaner fee-waiver stories",
+    "excerpt": "In our demo market watch, some card positioning is leaning more on fee waivers and practical value rather than oversized reward claims.",
+    "categorySlugs": [
+      "credit-cards"
+    ],
+    "tags": [
+      "credit cards",
+      "intro offers",
+      "rewards"
+    ],
+    "author": "Sam Bennett",
+    "publishedAt": "2026-03-11",
+    "readTime": "3 min read",
+    "featured": true,
+    "coverLabel": "Card market",
+    "content": [
+      {
+        "heading": "Why the framing is changing",
+        "paragraphs": [
+          "Fee waivers are easier for consumers to understand and can feel more concrete than large points numbers that depend on complex redemption assumptions.",
+          "That makes annual-fee comparisons even more central to the shortlist process."
+        ],
+        "bullets": [
+          "Fee waivers are more tangible.",
+          "Rewards comparisons still need context.",
+          "Lower-complexity messaging may convert better."
+        ]
+      },
+      {
+        "heading": "What to compare now",
+        "paragraphs": [
+          "Look at the annual fee after any waiver period, the earn rate, and whether the card still feels worth keeping after year one."
+        ],
+        "bullets": [
+          "Post-promo fee",
+          "Ongoing earn value",
+          "Repayment suitability"
+        ]
+      },
+      {
+        "heading": "Practical angle",
+        "paragraphs": [
+          "Cleaner intro-offer framing can be a positive development if it helps shoppers compare cards on value they can actually use."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Credit card intro offers are shifting from giant points headlines to cleaner fee-waiver stories",
+      "description": "In our demo market watch, some card positioning is leaning more on fee waivers and practical value rather than oversized reward claims.",
+      "keywords": [
+        "credit cards",
+        "intro offers",
+        "rewards"
+      ]
+    }
+  },
+  {
+    "id": "news-energy-retailer-value-bundles-expand",
+    "slug": "energy-retailer-value-bundles-expand",
+    "type": "news",
+    "title": "Energy retailer value bundles expand as providers look for stickier households",
+    "excerpt": "Bundle positioning is becoming a clearer part of the energy comparison story, especially where providers want longer relationships with households.",
+    "categorySlugs": [
+      "energy"
+    ],
+    "tags": [
+      "energy",
+      "bundles",
+      "household bills"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-03-05",
+    "readTime": "2 min read",
+    "featured": false,
+    "coverLabel": "Energy watch",
+    "content": [
+      {
+        "heading": "The bundle trend",
+        "paragraphs": [
+          "Retailers increasingly package discounts, app perks, or adjacent services to make switching less about price alone.",
+          "That can be useful, but only if the overall bill outcome still stacks up."
+        ],
+        "bullets": [
+          "Bundle value should be tested.",
+          "Household fit matters.",
+          "Price still anchors the decision."
+        ]
+      },
+      {
+        "heading": "Where the risk sits",
+        "paragraphs": [
+          "Bundles can create noise. The comparison job is to see whether the extras improve the bill outcome or simply complicate the offer."
+        ],
+        "bullets": [
+          "Estimate total value",
+          "Ignore fluff extras",
+          "Check contract flexibility"
+        ]
+      },
+      {
+        "heading": "What this means for users",
+        "paragraphs": [
+          "Comparison experiences that show estimated bill impact alongside feature notes will feel more decision-ready in a bundle-heavy market."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Energy retailer value bundles expand as providers look for stickier households",
+      "description": "Bundle positioning is becoming a clearer part of the energy comparison story, especially where providers want longer relationships with households.",
+      "keywords": [
+        "energy",
+        "bundles",
+        "household bills"
+      ]
+    }
+  },
+  {
+    "id": "news-broadband-price-pressure-on-premium-speed-tiers",
+    "slug": "broadband-price-pressure-on-premium-speed-tiers",
+    "type": "news",
+    "title": "Broadband price pressure is strongest on premium speed tiers",
+    "excerpt": "Premium speed plans remain competitive in our demo set, which makes feature quality and support more important as differentiators.",
+    "categorySlugs": [
+      "broadband"
+    ],
+    "tags": [
+      "broadband",
+      "speed tiers",
+      "pricing"
+    ],
+    "author": "Alex Morgan",
+    "publishedAt": "2026-03-03",
+    "readTime": "2 min read",
+    "featured": false,
+    "coverLabel": "Broadband update",
+    "content": [
+      {
+        "heading": "The market shape",
+        "paragraphs": [
+          "When premium speed pricing compresses, support, setup friction, and modem policy can become more influential in the final choice.",
+          "That is good news for households that know they genuinely need higher speeds."
+        ],
+        "bullets": [
+          "Support matters more.",
+          "Premium speed gaps can narrow.",
+          "Shortlists should compare setup friction too."
+        ]
+      },
+      {
+        "heading": "Best practice",
+        "paragraphs": [
+          "If you are thinking about a premium tier, map the busiest time in your household first so you can tell whether the extra speed is actually useful."
+        ],
+        "bullets": [
+          "Know your peak-hour use",
+          "Check promo expiry",
+          "Compare modem policy"
+        ]
+      },
+      {
+        "heading": "Short-term outlook",
+        "paragraphs": [
+          "Expect mid-tier and premium plans to keep competing closely, especially where digital-first providers want easier acquisition."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Broadband price pressure is strongest on premium speed tiers",
+      "description": "Premium speed plans remain competitive in our demo set, which makes feature quality and support more important as differentiators.",
+      "keywords": [
+        "broadband",
+        "speed tiers",
+        "pricing"
+      ]
+    }
+  },
+  {
+    "id": "news-business-banking-fee-packages-get-simpler",
+    "slug": "business-banking-fee-packages-get-simpler",
+    "type": "news",
+    "title": "Business banking fee packages are getting simpler as providers target smaller operators",
+    "excerpt": "A clearer fee story may help smaller teams compare business accounts and cards without wading through layers of legacy pricing.",
+    "categorySlugs": [
+      "business",
+      "bank-accounts"
+    ],
+    "tags": [
+      "business banking",
+      "fees",
+      "cashflow"
+    ],
+    "author": "Priya Shah",
+    "publishedAt": "2026-02-20",
+    "readTime": "3 min read",
+    "featured": false,
+    "coverLabel": "Business banking",
+    "content": [
+      {
+        "heading": "The angle",
+        "paragraphs": [
+          "Simpler packaging makes sense in a market where newer businesses want predictable operating costs and easier digital adoption.",
+          "That can improve shortlist clarity, especially when multi-user features and integrations are also easier to compare."
+        ],
+        "bullets": [
+          "Fee transparency helps decision-making.",
+          "Predictable costs suit smaller operators.",
+          "Integration quality remains important."
+        ]
+      },
+      {
+        "heading": "What to compare",
+        "paragraphs": [
+          "Review monthly account fees, transaction inclusions, employee card settings, and whether finance tools fit the workflow you already use."
+        ],
+        "bullets": [
+          "Monthly fee",
+          "Integrations",
+          "Approval controls"
+        ]
+      },
+      {
+        "heading": "Why this matters",
+        "paragraphs": [
+          "Cleaner pricing helps operators spend less time decoding products and more time choosing the right banking setup."
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Business banking fee packages are getting simpler as providers target smaller operators",
+      "description": "A clearer fee story may help smaller teams compare business accounts and cards without wading through layers of legacy pricing.",
+      "keywords": [
+        "business banking",
+        "fees",
+        "cashflow"
+      ]
+    }
+  }
+]

@@ -1,0 +1,362 @@
+{
+  "topLinks": [
+    {
+      "label": "Guides",
+      "href": "/guides"
+    },
+    {
+      "label": "News",
+      "href": "/news"
+    },
+    {
+      "label": "Reports",
+      "href": "/reports"
+    },
+    {
+      "label": "Awards",
+      "href": "/awards"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    }
+  ],
+  "utilityLinks": [
+    {
+      "label": "Tools",
+      "href": "/tools",
+      "description": "Calculators and planning helpers"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact",
+      "description": "Talk to the team"
+    }
+  ],
+  "megaMenuGroups": [
+    {
+      "title": "Home loans",
+      "href": "/home-loans",
+      "blurb": "Mortgages, refinancing, and repayment support.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Home loans",
+              "href": "/home-loans"
+            },
+            {
+              "label": "Refinance playbook",
+              "href": "/guides/home-loan-refinancing-playbook"
+            }
+          ]
+        },
+        {
+          "title": "Learn",
+          "links": [
+            {
+              "label": "Fixed vs variable",
+              "href": "/guides/fixed-vs-variable-home-loans"
+            },
+            {
+              "label": "Latest news",
+              "href": "/news/variable-mortgage-rate-competition-tightens"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            {
+              "label": "Borrowing power",
+              "href": "/tools#borrowing-power-estimator"
+            },
+            {
+              "label": "Repayment calculator",
+              "href": "/tools#home-loan-repayment-calculator"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Browse home loans",
+        "href": "/home-loans",
+        "description": "Open the full comparison hub"
+      }
+    },
+    {
+      "title": "Savings & deposits",
+      "href": "/savings-accounts",
+      "blurb": "Savings accounts, term deposits, and fixed-return strategies.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Savings accounts",
+              "href": "/savings-accounts"
+            },
+            {
+              "label": "Term deposits",
+              "href": "/term-deposits"
+            }
+          ]
+        },
+        {
+          "title": "Learn",
+          "links": [
+            {
+              "label": "Emergency fund guide",
+              "href": "/guides/emergency-fund-blueprint"
+            },
+            {
+              "label": "Laddering guide",
+              "href": "/guides/term-deposit-laddering"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            {
+              "label": "Savings planner",
+              "href": "/tools#savings-goal-planner"
+            },
+            {
+              "label": "Deposit estimator",
+              "href": "/tools#term-deposit-interest-estimator"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Explore savings",
+        "href": "/savings-accounts",
+        "description": "Rate, condition, and strategy comparisons"
+      }
+    },
+    {
+      "title": "Banking & cards",
+      "href": "/credit-cards",
+      "blurb": "Credit cards, bank accounts, and everyday cashflow setup.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Credit cards",
+              "href": "/credit-cards"
+            },
+            {
+              "label": "Bank accounts",
+              "href": "/bank-accounts"
+            },
+            {
+              "label": "Personal loans",
+              "href": "/personal-loans"
+            }
+          ]
+        },
+        {
+          "title": "Learn",
+          "links": [
+            {
+              "label": "Rewards guide",
+              "href": "/guides/credit-card-rewards-without-overspending"
+            },
+            {
+              "label": "Balance-transfer guide",
+              "href": "/guides/balance-transfer-timeline"
+            }
+          ]
+        },
+        {
+          "title": "Watch",
+          "links": [
+            {
+              "label": "Card market news",
+              "href": "/news/credit-card-intro-offers-shift-to-fee-waivers"
+            },
+            {
+              "label": "Banking report",
+              "href": "/reports/quarterly-banking-sentiment"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Open banking hub",
+        "href": "/bank-accounts",
+        "description": "Cards, accounts, and guides"
+      }
+    },
+    {
+      "title": "Insurance",
+      "href": "/insurance",
+      "blurb": "Insurance snapshots and policy-fit guidance.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Insurance hub",
+              "href": "/insurance"
+            },
+            {
+              "label": "Excess guide",
+              "href": "/guides/insurance-excess-explained"
+            }
+          ]
+        },
+        {
+          "title": "Awards",
+          "links": [
+            {
+              "label": "Innovation awards",
+              "href": "/awards"
+            },
+            {
+              "label": "Experts Choice",
+              "href": "/awards"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Browse insurance",
+        "href": "/insurance",
+        "description": "Policy-fit comparisons"
+      }
+    },
+    {
+      "title": "Energy",
+      "href": "/energy",
+      "blurb": "Electricity and gas comparisons with switching guidance.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Energy hub",
+              "href": "/energy"
+            }
+          ]
+        },
+        {
+          "title": "Learn",
+          "links": [
+            {
+              "label": "Switching guide",
+              "href": "/guides/energy-plan-switching"
+            },
+            {
+              "label": "Latest energy watch",
+              "href": "/news/energy-retailer-value-bundles-expand"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            {
+              "label": "Bill compare checklist",
+              "href": "/tools#energy-bill-compare-checklist"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Compare energy plans",
+        "href": "/energy",
+        "description": "Estimated bill impact and household fit"
+      }
+    },
+    {
+      "title": "Broadband",
+      "href": "/broadband",
+      "blurb": "Internet plan comparisons for households of different sizes.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Broadband hub",
+              "href": "/broadband"
+            }
+          ]
+        },
+        {
+          "title": "Learn",
+          "links": [
+            {
+              "label": "Speed-tier guide",
+              "href": "/guides/choose-broadband-speed"
+            },
+            {
+              "label": "Broadband update",
+              "href": "/news/broadband-price-pressure-on-premium-speed-tiers"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            {
+              "label": "Plan shortlist helper",
+              "href": "/tools#broadband-plan-shortlist"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Browse broadband",
+        "href": "/broadband",
+        "description": "Speed, price, and setup-fit comparisons"
+      }
+    },
+    {
+      "title": "Business",
+      "href": "/business",
+      "blurb": "Business banking, cards, and cashflow support.",
+      "sections": [
+        {
+          "title": "Compare",
+          "links": [
+            {
+              "label": "Business hub",
+              "href": "/business"
+            }
+          ]
+        },
+        {
+          "title": "Learn",
+          "links": [
+            {
+              "label": "Cashflow stack guide",
+              "href": "/guides/business-cashflow-stack"
+            },
+            {
+              "label": "Cashflow survey",
+              "href": "/reports/small-business-cashflow-survey"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "links": [
+            {
+              "label": "Cashflow check-up",
+              "href": "/tools#business-cashflow-checkup"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Explore business products",
+        "href": "/business",
+        "description": "Accounts, lending, and operator guidance"
+      }
+    }
+  ]
+}

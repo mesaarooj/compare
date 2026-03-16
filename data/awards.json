@@ -1,0 +1,156 @@
+[
+  {
+    "id": "award-experts-choice-2026",
+    "slug": "experts-choice-2026",
+    "title": "Experts Choice 2026",
+    "year": 2026,
+    "badgeLabel": "Analyst selected",
+    "description": "A methodology-led award set highlighting products that balance value, usability, and feature quality in their category.",
+    "summary": "Our editorial and product research framework highlights standout value and usability across finance and household-bill categories.",
+    "categories": [
+      "Home loans",
+      "Savings accounts",
+      "Credit cards",
+      "Energy"
+    ],
+    "winners": [
+      {
+        "category": "Home loans",
+        "winner": "Summit Bank Variable Flex Home Loan",
+        "reason": "Strong balance of pricing, offset access, and digital refinance support."
+      },
+      {
+        "category": "Savings accounts",
+        "winner": "Pine Savings High Bonus Saver",
+        "reason": "A compelling mix of rate and manageable conditions."
+      },
+      {
+        "category": "Credit cards",
+        "winner": "Everyday Card Co Low Rate Everyday Card",
+        "reason": "Low ongoing cost with fewer surprises for rate-sensitive users."
+      },
+      {
+        "category": "Energy",
+        "winner": "BrightGrid Balanced Saver Energy Plan",
+        "reason": "Clear expected bill value and clean household fit."
+      }
+    ],
+    "methodology": [
+      "Products are screened against category-specific value metrics and consumer usability signals.",
+      "Commercial relationships do not change the methodology criteria used in the demo project.",
+      "Awards are intended to showcase how editorial content, product cards, and badges can work together inside a scalable UI system."
+    ]
+  },
+  {
+    "id": "award-customer-favourites-2026",
+    "slug": "customer-favourites-2026",
+    "title": "Customer Favourites 2026",
+    "year": 2026,
+    "badgeLabel": "Consumer-led",
+    "description": "A promotional-style award layer built around usability, digital confidence, and overall customer friendliness.",
+    "summary": "This award page demonstrates how a finance platform can surface a second award system with a distinct voice and promotional treatment.",
+    "categories": [
+      "Bank accounts",
+      "Broadband",
+      "Business banking"
+    ],
+    "winners": [
+      {
+        "category": "Bank accounts",
+        "winner": "Flow Bank Smart Everyday Account",
+        "reason": "Simple fee-free proposition with strong digital controls."
+      },
+      {
+        "category": "Broadband",
+        "winner": "MetroNet Everyday 100 Broadband Plan",
+        "reason": "Balanced speed-tier value for mainstream households."
+      },
+      {
+        "category": "Business banking",
+        "winner": "Ledger Bank Business Flow Account",
+        "reason": "Clean cashflow visibility and integrations for operators."
+      }
+    ],
+    "methodology": [
+      "Customer-favourite style awards can be layered alongside analyst-led badges.",
+      "The UI is designed so different award families can reuse the same card and detail components.",
+      "Future API integration can populate award winners, methodology, and promotional copy without changing the page structure."
+    ]
+  },
+  {
+    "id": "award-innovation-2026",
+    "slug": "innovation-2026",
+    "title": "Innovation Awards 2026",
+    "year": 2026,
+    "badgeLabel": "Innovation",
+    "description": "Celebrates product and digital-experience ideas that make comparison outcomes easier to act on.",
+    "summary": "Innovation here is less about novelty and more about removing friction for consumers trying to shortlist the right option.",
+    "categories": [
+      "Home loans",
+      "Bank accounts",
+      "Insurance"
+    ],
+    "winners": [
+      {
+        "category": "Home loans",
+        "winner": "Coastal Lending Refinance Cashback Home Loan",
+        "reason": "A strong digital refinance journey with transparent progress cues."
+      },
+      {
+        "category": "Bank accounts",
+        "winner": "Flow Bank Smart Everyday Account",
+        "reason": "Card controls and cashflow tools feel genuinely useful."
+      },
+      {
+        "category": "Insurance",
+        "winner": "CoverWise Comprehensive Car Cover Snapshot",
+        "reason": "Clear excess framing and a well-presented claims flow."
+      }
+    ],
+    "methodology": [
+      "Innovation awards focus on digital usability, clarity, and decision support.",
+      "They are designed to show how promotional content can still live inside a structured, reusable information architecture."
+    ]
+  },
+  {
+    "id": "award-value-awards-2026",
+    "slug": "value-awards-2026",
+    "title": "Value Awards 2026",
+    "year": 2026,
+    "badgeLabel": "Best value",
+    "description": "Highlights products that combine sensible pricing with a service or feature set that still feels complete.",
+    "summary": "Value awards help illustrate a more promotional merchandising layer without abandoning an editorially trustworthy feel.",
+    "categories": [
+      "Personal loans",
+      "Car loans",
+      "Broadband",
+      "Business"
+    ],
+    "winners": [
+      {
+        "category": "Personal loans",
+        "winner": "Unison Bank Secured Choice Loan",
+        "reason": "Consistently attractive price and repayment flexibility."
+      },
+      {
+        "category": "Car loans",
+        "winner": "DriveFirst New Car Saver Loan",
+        "reason": "Competitive structure with dealership-friendly pre-approval."
+      },
+      {
+        "category": "Broadband",
+        "winner": "MetroNet Everyday 100 Broadband Plan",
+        "reason": "A well-judged balance between speed and monthly cost."
+      },
+      {
+        "category": "Business",
+        "winner": "Ledger Bank Business Flow Account",
+        "reason": "Low-fee account design with strong operational value."
+      }
+    ],
+    "methodology": [
+      "Value is judged on the relationship between price, usability, and practical feature quality.",
+      "The badge system is intentionally reusable so a backend can later drive campaign-specific award merchandising."
+    ]
+  }
+]

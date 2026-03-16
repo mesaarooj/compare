@@ -1,0 +1,134 @@
+{
+  "tagline": "FinCompare Pro is a modern, JSON-driven finance comparison platform inspired by category-rich product research experiences.",
+  "linkGroups": [
+    {
+      "title": "Compare",
+      "links": [
+        {
+          "label": "Home loans",
+          "href": "/home-loans"
+        },
+        {
+          "label": "Savings accounts",
+          "href": "/savings-accounts"
+        },
+        {
+          "label": "Term deposits",
+          "href": "/term-deposits"
+        },
+        {
+          "label": "Personal loans",
+          "href": "/personal-loans"
+        },
+        {
+          "label": "Car loans",
+          "href": "/car-loans"
+        },
+        {
+          "label": "Credit cards",
+          "href": "/credit-cards"
+        },
+        {
+          "label": "Bank accounts",
+          "href": "/bank-accounts"
+        },
+        {
+          "label": "Insurance",
+          "href": "/insurance"
+        },
+        {
+          "label": "Energy",
+          "href": "/energy"
+        },
+        {
+          "label": "Broadband",
+          "href": "/broadband"
+        },
+        {
+          "label": "Business",
+          "href": "/business"
+        }
+      ]
+    },
+    {
+      "title": "Learn",
+      "links": [
+        {
+          "label": "Guides",
+          "href": "/guides"
+        },
+        {
+          "label": "News",
+          "href": "/news"
+        },
+        {
+          "label": "Reports",
+          "href": "/reports"
+        },
+        {
+          "label": "Tools",
+          "href": "/tools"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        {
+          "label": "Awards",
+          "href": "/awards"
+        }
+      ]
+    },
+    {
+      "title": "Demo admin",
+      "links": [
+        {
+          "label": "Login",
+          "href": "/auth/login"
+        },
+        {
+          "label": "Register",
+          "href": "/auth/register"
+        },
+        {
+          "label": "Dashboard",
+          "href": "/dashboard"
+        }
+      ]
+    }
+  ],
+  "legalLinks": [
+    {
+      "label": "Terms of use",
+      "href": "/about"
+    },
+    {
+      "label": "Privacy",
+      "href": "/contact"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com"
+    },
+    {
+      "label": "X",
+      "href": "https://x.com"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com"
+    }
+  ],
+  "disclaimer": "Information in this demo project is for illustrative comparison UX purposes only and should not be treated as personal financial advice."
+}

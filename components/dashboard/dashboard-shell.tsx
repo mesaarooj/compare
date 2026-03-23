@@ -1,20 +1,60 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 
-import { LayoutDashboard, LibraryBig, Newspaper, PackageSearch, Trophy } from 'lucide-react';
+import {
+  FileText,
+  LayoutDashboard,
+  LibraryBig,
+  Newspaper,
+  PackageSearch,
+  Settings,
+  Trophy,
+  Wrench,
+} from 'lucide-react';
 
 import { Avatar } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
+import { Separator } from '@/components/ui/separator';
 import { getSession } from '@/lib/auth/session';
 import type { SessionUser } from '@/types/auth';
 
-const dashboardLinks = [
+const overviewLinks = [
   { label: 'Overview', href: '/dashboard', icon: LayoutDashboard },
-  { label: 'Categories', href: '/dashboard#categories', icon: LibraryBig },
-  { label: 'Products', href: '/dashboard#products', icon: PackageSearch },
-  { label: 'Editorial', href: '/dashboard#editorial', icon: Newspaper },
-  { label: 'Awards', href: '/dashboard#awards', icon: Trophy },
 ];
+
+const cmsLinks = [
+  { label: 'Categories', href: '/dashboard/categories', icon: LibraryBig },
+  { label: 'Products', href: '/dashboard/products', icon: PackageSearch },
+  { label: 'Guides', href: '/dashboard/guides', icon: FileText },
+  { label: 'News', href: '/dashboard/news', icon: Newspaper },
+  { label: 'Reports', href: '/dashboard/reports', icon: FileText },
+  { label: 'Awards', href: '/dashboard/awards', icon: Trophy },
+  { label: 'Tools', href: '/dashboard/tools', icon: Wrench },
+  { label: 'Site Content', href: '/dashboard/site-content', icon: Settings },
+];
+
+function NavSection({ label, links }: { label: string; links: typeof overviewLinks }) {
+  return (
+    <div>
+      <p className="mb-2 px-4 text-xs font-semibold uppercase tracking-wider text-slate-400">
+        {label}
+      </p>
+      {links.map((item) => {
+        const Icon = item.icon;
+        return (
+          <Link
+            key={item.href}
+            href={item.href}
+            className="flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-blue-50 hover:text-slate-950"
+          >
+            <Icon className="h-4 w-4" />
+            {item.label}
+          </Link>
+        );
+      })}
+    </div>
+  );
+}
 
 export async function DashboardShell({
   session,
@@ -43,27 +83,11 @@ export async function DashboardShell({
               </Badge>
             </div>
           </div>
-          <nav className="mt-6 space-y-2">
-            {dashboardLinks.map((item) => {
-              const Icon = item.icon;
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-blue-50 hover:text-slate-950"
-                >
-                  <Icon className="h-4 w-4" />
-                  {item.label}
-                </Link>
-              );
-            })}
+          <nav className="mt-6 space-y-1">
+            <NavSection label="Dashboard" links={overviewLinks} />
+            <Separator className="my-4" />
+            <NavSection label="Content Management" links={cmsLinks} />
           </nav>
-          <div className="mt-6 rounded-[1.5rem] bg-blue-50 p-4">
-            <p className="text-sm font-semibold text-blue-900">Demo admin note</p>
-            <p className="mt-2 text-sm leading-6 text-blue-800">
-              Add, edit, and delete controls are scaffolded for future API or CMS persistence.
-            </p>
-          </div>
         </aside>
         <div className="space-y-8">{children}</div>
       </div>

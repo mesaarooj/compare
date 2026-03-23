@@ -6,8 +6,8 @@ const DATA_SOURCE = process.env.DATA_SOURCE ?? 'json';
 /**
  * Central data access boundary.
  *
- * Today it reads local JSON files from /data.
- * Later you can switch DATA_SOURCE=api and point API_BASE_URL at a REST backend.
+ * DATA_SOURCE=json  → reads local JSON files from /data.
+ * DATA_SOURCE=api   → fetches from the Django BFF at API_BASE_URL.
  */
 export async function getData<T>(resource: string): Promise<T> {
   if (DATA_SOURCE === 'api') {
@@ -30,14 +30,19 @@ async function fetchFromApi<T>(resource: string): Promise<T> {
     throw new Error('API_BASE_URL must be defined when DATA_SOURCE=api');
   }
 
-  const response = await fetch(`${baseUrl}/${resource}`, {
+  const url = `${baseUrl}/${resource}/`;
+
+  const response = await fetch(url, {
     next: {
       revalidate: 60,
     },
   });
 
   if (!response.ok) {
-    throw new Error(`Failed to fetch ${resource} from API`);
+    const body = await response.text().catch(() => '');
+    throw new Error(
+      `Failed to fetch ${resource} from API (${response.status}): ${body.slice(0, 200)}`,
+    );
   }
 
   return response.json() as Promise<T>;

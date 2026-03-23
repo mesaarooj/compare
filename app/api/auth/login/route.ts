@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 
+import { ACCESS_COOKIE, REFRESH_COOKIE } from '@/lib/admin-api/client';
 import { attachSessionCookie } from '@/lib/auth/session';
+import { SESSION_MAX_AGE } from '@/lib/auth/constants';
 import { authService } from '@/lib/services/auth.service';
 import { validateLoginPayload } from '@/lib/auth/validation';
 import type { LoginPayload } from '@/types/auth';
@@ -50,6 +52,28 @@ export async function POST(request: Request) {
     message: result.message,
     redirectTo,
   });
+
+  if ('tokens' in result && result.tokens) {
+    const secure = process.env.NODE_ENV === 'production';
+    response.cookies.set({
+      name: ACCESS_COOKIE,
+      value: result.tokens.access,
+      httpOnly: true,
+      sameSite: 'lax',
+      secure,
+      path: '/',
+      maxAge: 60 * 14,
+    });
+    response.cookies.set({
+      name: REFRESH_COOKIE,
+      value: result.tokens.refresh,
+      httpOnly: true,
+      sameSite: 'lax',
+      secure,
+      path: '/',
+      maxAge: SESSION_MAX_AGE,
+    });
+  }
 
   return attachSessionCookie(response, result.user, redirectTo);
 }

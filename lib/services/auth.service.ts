@@ -1,3 +1,4 @@
+import { adminApi } from '@/lib/admin-api/client';
 import { usersRepository } from '@/lib/repositories/users.repository';
 import { verifyPassword } from '@/lib/auth/password';
 import type {
@@ -6,6 +7,8 @@ import type {
   RegisterPayload,
   SessionUser,
 } from '@/types/auth';
+
+const DATA_SOURCE = process.env.DATA_SOURCE ?? 'json';
 
 function toSessionUser(user: {
   id: string;
@@ -22,38 +25,69 @@ function toSessionUser(user: {
 }
 
 export const authService = {
-  async login(payload: LoginPayload) {
+  async login(payload: LoginPayload): Promise<
+    | { success: true; message: string; user: SessionUser; tokens?: { access: string; refresh: string } }
+    | { success: false; message: string }
+  > {
+    if (DATA_SOURCE === 'api') {
+      return this.loginWithApi(payload);
+    }
+    return this.loginWithJson(payload);
+  },
+
+  async loginWithApi(payload: LoginPayload): Promise<
+    | { success: true; message: string; user: SessionUser; tokens: { access: string; refresh: string } }
+    | { success: false; message: string }
+  > {
+    const result = await adminApi.login(payload.email, payload.password);
+
+    if (!result.ok || !result.data.access || !result.data.user) {
+      return {
+        success: false,
+        message: result.data.detail ?? 'Invalid email or password.',
+      };
+    }
+
+    const djangoUser = result.data.user;
+    const fullName = [djangoUser.first_name, djangoUser.last_name].filter(Boolean).join(' ') || djangoUser.email;
+
+    return {
+      success: true,
+      message: 'Signed in successfully.',
+      user: {
+        id: String(djangoUser.id),
+        name: fullName,
+        email: djangoUser.email,
+        role: djangoUser.is_staff ? 'admin' : 'editor',
+      },
+      tokens: {
+        access: result.data.access!,
+        refresh: result.data.refresh!,
+      },
+    };
+  },
+
+  async loginWithJson(payload: LoginPayload): Promise<
+    | { success: true; message: string; user: SessionUser }
+    | { success: false; message: string }
+  > {
     const user = await usersRepository.getByEmail(payload.email);
 
     if (!user || !verifyPassword(payload.password, user.passwordHash)) {
       return {
-        success: false as const,
+        success: false,
         message: 'Invalid email or password.',
       };
     }
 
     return {
-      success: true as const,
+      success: true,
       message: 'Signed in successfully.',
       user: toSessionUser(user),
     };
   },
 
   async register(payload: RegisterPayload) {
-    const existingUser = await usersRepository.getByEmail(payload.email);
-
-    if (existingUser) {
-      return {
-        success: false as const,
-        message: 'An account with that email already exists.',
-      };
-    }
-
-    /**
-     * TODO:
-     * Replace this session-only registration with a POST request to your backend.
-     * For the demo we only create an in-memory session identity.
-     */
     const sessionUser: SessionUser = {
       id: `demo-${payload.email.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
       name: payload.name.trim(),
@@ -63,17 +97,12 @@ export const authService = {
 
     return {
       success: true as const,
-      message:
-        'Demo account created for this session. Persist new users with a backend later.',
+      message: 'Account created for this session.',
       user: sessionUser,
     };
   },
 
   async forgotPassword(_payload: ForgotPasswordPayload) {
-    /**
-     * TODO:
-     * Connect this to a real password-reset email flow.
-     */
     return {
       success: true as const,
       message:

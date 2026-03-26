@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 import { ArrowRight, Sparkles } from 'lucide-react';
 
-import { SearchBar } from '@/components/shared/search-bar';
+import { AISearchBar } from '@/components/ai/ai-search-bar';
 import { buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils/cn';
 import type { HomeContent } from '@/types/site-content';
@@ -36,7 +36,7 @@ export function HeroSection({ hero, stats }: { hero: HomeContent['hero']; stats:
             <h1 className="heading-xl mt-6 max-w-4xl text-slate-950">{renderTitle(hero.title)}</h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">{hero.description}</p>
             <div className="mt-8 max-w-2xl">
-              <SearchBar action="/guides" placeholder={hero.searchPlaceholder} />
+              <AISearchBar />
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href={hero.primaryAction.href} className={cn(buttonVariants({ size: 'lg' }))}>

@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 
 import './globals.css';
 
+import { AIChatPanel } from '@/components/ai/ai-chat-panel';
 import { Footer } from '@/components/layout/footer';
 import { Header } from '@/components/layout/header';
 import { getSession } from '@/lib/auth/session';
@@ -37,6 +38,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <Header navigation={navigation} session={session} />
         <div id="content">{children}</div>
         <Footer footer={footer} />
+        <AIChatPanel />
       </body>
     </html>
   );
